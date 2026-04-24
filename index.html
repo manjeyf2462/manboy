@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLOBAL INVESTISSEMENT — Trading & Finance Mondiale</title>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{--deep:#030810;--navy:#050F1E;--blue:#0D2E6B;--royal:#1245A8;--cyan:#00D4FF;--green:#00FF88;--gold:#FFB800;--orange:#FF6B00;--pink:#FF0080;--purple:#7B00FF;--red:#FF1744;--white:#FFFFFF;--g-blue:linear-gradient(135deg,#0D2E6B,#1245A8,#00D4FF);--g-gold:linear-gradient(135deg,#FFB800,#FF6B00);--g-green:linear-gradient(135deg,#00FF88,#00D4FF);--g-fire:linear-gradient(135deg,#FF6B00,#FF0080,#7B00FF);--g-neon:linear-gradient(135deg,#00D4FF,#00FF88);--shadow-cyan:0 0 30px rgba(0,212,255,0.4);--shadow-gold:0 0 30px rgba(255,184,0,0.4);--shadow-green:0 0 30px rgba(0,255,136,0.4)}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font-family:'Rajdhani',sans-serif;background:var(--deep);color:var(--white);overflow-x:hidden}
+.cursor{position:fixed;width:12px;height:12px;border-radius:50%;background:var(--cyan);pointer-events:none;z-index:1;transform:translate(-50%,-50%);box-shadow:0 0 15px var(--cyan)}
+.cursor-ring{position:fixed;width:32px;height:32px;border-radius:50%;border:1.5px solid rgba(0,212,255,0.5);pointer-events:none;z-index:1;transform:translate(-50%,-50%);transition:all 0.15s ease}
+#particles{position:fixed;top:0;left:0;width:100%;height:100%;z-index:0;pointer-events:none}
+.ticker-top{position:fixed;top:0;left:0;width:100%;z-index:1001;background:rgba(5,15,30,0.98);border-bottom:1px solid rgba(0,212,255,0.2);padding:5px 0;overflow:hidden}
+.ticker-content{display:flex;gap:48px;animation:tickerLeft 40s linear infinite;white-space:nowrap}
+@keyframes tickerLeft{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.tick-item{font-family:'Orbitron',sans-serif;font-size:10px;display:flex;align-items:center;gap:6px;letter-spacing:1px}
+.tick-up{color:var(--green)}.tick-down{color:var(--red)}.tick-neutral{color:rgba(255,255,255,0.4)}
+nav{position:fixed;top:30px;width:100%;z-index:1000;padding:0 40px;display:flex;align-items:center;justify-content:space-between;height:60px;background:rgba(3,8,16,0.97);backdrop-filter:blur(20px);border-bottom:1px solid rgba(0,212,255,0.1)}
+nav::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),var(--green),var(--gold),transparent)}
+.nav-logo{display:flex;align-items:center;gap:12px;cursor:pointer}
+.logo-circle{width:44px;height:44px;border-radius:50%;background:var(--g-gold);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-size:13px;font-weight:900;color:var(--deep);overflow:hidden;border:2px solid rgba(255,184,0,0.4);box-shadow:var(--shadow-gold)}
+.logo-circle img{width:100%;height:100%;object-fit:cover;display:none}
+.brand-name{font-family:'Orbitron',sans-serif;font-size:15px;font-weight:900;background:var(--g-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:2px}
+.brand-sub{font-size:9px;color:rgba(0,212,255,0.7);letter-spacing:3px;text-transform:uppercase;margin-top:1px}
+.nav-links{display:flex;gap:24px}.nav-links a{font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1.5px;color:rgba(255,255,255,0.6);text-decoration:none;transition:color 0.3s}.nav-links a:hover{color:var(--cyan)}
+.nav-btns{display:flex;gap:10px}
+.btn-nav{padding:8px 18px;border-radius:6px;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;letter-spacing:1.5px;cursor:pointer;transition:all 0.3s;border:none}
+.btn-login{background:transparent;color:var(--cyan);border:1.5px solid rgba(0,212,255,0.4)}.btn-login:hover{background:rgba(0,212,255,0.1)}
+.btn-register{background:var(--g-gold);color:var(--deep)}.btn-register:hover{transform:translateY(-2px);box-shadow:var(--shadow-gold)}
+
+/* HERO */
+.hero{min-height:100vh;position:relative;z-index:1;display:flex;align-items:center;padding:120px 60px 60px;overflow:hidden;background:radial-gradient(ellipse at 20% 50%,rgba(18,69,168,0.25) 0%,transparent 60%),radial-gradient(ellipse at 80% 20%,rgba(0,212,255,0.08) 0%,transparent 50%),var(--deep)}
+.grid-deco{position:absolute;inset:0;background-image:linear-gradient(rgba(0,212,255,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(0,212,255,0.03) 1px,transparent 1px);background-size:50px 50px;pointer-events:none}
+.hero-inner{display:grid;grid-template-columns:1fr 380px;gap:40px;align-items:center;width:100%;max-width:1300px;margin:0 auto}
+.hero-content{position:relative;z-index:2}
+.hero-tag{display:inline-flex;align-items:center;gap:8px;padding:5px 14px;border-radius:4px;background:rgba(0,212,255,0.08);border:1px solid rgba(0,212,255,0.25);margin-bottom:20px}
+.hero-tag span{font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--cyan)}
+.blink{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);animation:blinkAnim 1.2s ease infinite}
+@keyframes blinkAnim{0%,100%{opacity:1;box-shadow:0 0 8px var(--green)}50%{opacity:0.3}}
+.hero h1{font-family:'Bebas Neue',sans-serif;font-size:clamp(52px,6vw,88px);line-height:0.92;letter-spacing:2px;margin-bottom:20px}
+.hero h1 .l1{display:block;color:var(--white)}.hero h1 .l2{display:block;background:var(--g-neon);-webkit-background-clip:text;-webkit-text-fill-color:transparent}.hero h1 .l3{display:block;background:var(--g-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hero-desc{font-size:15px;color:rgba(255,255,255,0.55);line-height:1.7;margin-bottom:28px}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}
+.btn-primary{padding:13px 28px;background:var(--g-neon);color:var(--deep);border:none;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;letter-spacing:2px;cursor:pointer;transition:all 0.3s}.btn-primary:hover{transform:translateY(-2px);box-shadow:var(--shadow-green)}
+.btn-secondary{padding:13px 28px;background:transparent;color:var(--white);border:1.5px solid rgba(255,255,255,0.2);border-radius:8px;font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer;transition:all 0.3s}.btn-secondary:hover{border-color:var(--gold);color:var(--gold)}
+.hero-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.hstat{background:rgba(5,15,30,0.8);border:1px solid rgba(0,212,255,0.15);border-radius:10px;padding:14px;position:relative;overflow:hidden}
+.hstat::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+.hstat:nth-child(1)::before{background:var(--g-neon)}.hstat:nth-child(2)::before{background:var(--g-gold)}.hstat:nth-child(3)::before{background:var(--g-fire)}.hstat:nth-child(4)::before{background:linear-gradient(90deg,var(--purple),var(--cyan))}
+.hstat-val{font-family:'Orbitron',sans-serif;font-size:24px;font-weight:900;background:var(--g-neon);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.hstat-lbl{font-size:10px;color:rgba(255,255,255,0.35);margin-top:3px;letter-spacing:1px;font-family:'Orbitron',sans-serif}
+
+/* HERO RIGHT PANEL — compact trading widget */
+.hero-right{position:relative;z-index:2;display:flex;flex-direction:column;gap:12px}
+.live-cards-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.live-card{background:rgba(5,15,30,0.92);border:1px solid rgba(0,212,255,0.15);border-radius:10px;padding:12px 14px}
+.live-asset{font-family:'Orbitron',sans-serif;font-size:9px;color:rgba(255,255,255,0.4);letter-spacing:1px;margin-bottom:4px}
+.live-price{font-family:'Orbitron',sans-serif;font-size:16px;font-weight:900}
+.live-price.up{color:var(--green)}.live-price.down{color:var(--red)}.live-price.gold{color:var(--gold)}
+.live-chg{font-size:10px;margin-top:2px;display:flex;align-items:center;gap:3px}
+.mini-chart{width:100%;height:24px;margin-top:6px}
+/* Compact candlestick chart */
+.compact-chart-box{background:rgba(5,15,30,0.92);border:1px solid rgba(0,212,255,0.15);border-radius:10px;padding:14px}
+.compact-chart-title{font-family:'Orbitron',sans-serif;font-size:9px;color:var(--cyan);letter-spacing:2px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+.compact-chart-canvas{width:100%;height:110px}
+.chart-row-mini{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.cri{flex:1;min-width:60px;text-align:center;background:rgba(255,255,255,0.03);border-radius:6px;padding:6px}
+.cri-l{font-family:'Orbitron',sans-serif;font-size:8px;color:rgba(255,255,255,0.3);letter-spacing:1px}
+.cri-v{font-family:'Orbitron',sans-serif;font-size:11px;font-weight:700;margin-top:2px}
+.cri-v.up{color:var(--green)}.cri-v.gold{color:var(--gold)}.cri-v.cyan{color:var(--cyan)}
+
+/* MARKETS STRIP */
+.markets-strip{padding:24px 60px;background:rgba(3,8,16,0.95);border-top:1px solid rgba(0,212,255,0.08);border-bottom:1px solid rgba(0,212,255,0.08);position:relative;z-index:1}
+.mstrip-inner{display:flex;gap:20px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+.mstrip-inner::-webkit-scrollbar{display:none}
+.mcard{background:rgba(5,15,30,0.8);border:1px solid rgba(0,212,255,0.1);border-radius:10px;padding:12px 16px;min-width:140px;transition:all 0.3s;cursor:pointer;flex-shrink:0}
+.mcard:hover{border-color:rgba(0,212,255,0.35);transform:translateY(-3px)}
+.mc-sym{font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;margin-bottom:4px}
+.mc-pr{font-family:'Orbitron',sans-serif;font-size:15px;font-weight:900;margin-bottom:3px}
+.mc-ch{font-size:11px;font-weight:600;display:flex;align-items:center;gap:3px}
+.mc-ch.up{color:var(--green)}.mc-ch.down{color:var(--red)}
+
+/* SECTIONS */
+section{position:relative;z-index:1}
+.sec-label{font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:3px;color:var(--cyan);margin-bottom:10px;display:flex;align-items:center;gap:10px}
+.sec-label::before{content:'';display:inline-block;width:24px;height:1px;background:var(--g-neon)}
+.sec-title{font-family:'Bebas Neue',sans-serif;font-size:clamp(36px,4.5vw,64px);line-height:1;margin-bottom:12px;letter-spacing:2px}
+.sec-sub{color:rgba(255,255,255,0.45);font-size:14px;max-width:500px;line-height:1.7;margin-bottom:44px}
+
+/* FEATURES */
+.features-section{padding:70px 60px;background:linear-gradient(135deg,rgba(5,15,30,1) 0%,rgba(18,69,168,0.08) 50%,rgba(5,15,30,1) 100%)}
+.feat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.feat-card{border-radius:14px;padding:28px;position:relative;overflow:hidden;transition:all 0.4s}
+.feat-card:nth-child(1){background:rgba(0,212,255,0.06);border:1px solid rgba(0,212,255,0.18)}.feat-card:nth-child(2){background:rgba(0,255,136,0.06);border:1px solid rgba(0,255,136,0.18)}.feat-card:nth-child(3){background:rgba(255,184,0,0.06);border:1px solid rgba(255,184,0,0.18)}.feat-card:nth-child(4){background:rgba(255,107,0,0.06);border:1px solid rgba(255,107,0,0.18)}.feat-card:nth-child(5){background:rgba(123,0,255,0.06);border:1px solid rgba(123,0,255,0.18)}.feat-card:nth-child(6){background:rgba(255,0,128,0.06);border:1px solid rgba(255,0,128,0.18)}
+.feat-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px}
+.feat-card:nth-child(1)::before{background:var(--g-neon)}.feat-card:nth-child(2)::before{background:linear-gradient(90deg,var(--green),var(--cyan))}.feat-card:nth-child(3)::before{background:var(--g-gold)}.feat-card:nth-child(4)::before{background:linear-gradient(90deg,var(--orange),var(--red))}.feat-card:nth-child(5)::before{background:linear-gradient(90deg,var(--purple),var(--pink))}.feat-card:nth-child(6)::before{background:linear-gradient(90deg,var(--pink),var(--orange))}
+.feat-card:hover{transform:translateY(-7px)}
+.feat-icon{font-size:32px;margin-bottom:14px;display:block}
+.feat-title{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px;margin-bottom:8px}
+.feat-desc{color:rgba(255,255,255,0.5);font-size:13px;line-height:1.6}
+
+/* TARIFS */
+.tarifs-section{padding:70px 60px;background:var(--deep)}
+.tarifs-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(18,69,168,0.12),transparent 70%)}
+.country-search-wrap{display:flex;justify-content:center;margin-bottom:16px;position:relative}
+.country-search{padding:11px 18px 11px 42px;background:rgba(5,15,30,0.8);border:1px solid rgba(0,212,255,0.2);border-radius:8px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:14px;width:100%;max-width:400px;transition:border 0.3s}
+.country-search:focus{outline:none;border-color:var(--cyan)}
+.country-search::placeholder{color:rgba(255,255,255,0.2)}
+.search-icon-pos{position:absolute;left:calc(50% - 188px);top:50%;transform:translateY(-50%);color:rgba(0,212,255,0.4);pointer-events:none}
+.country-tabs-wrap{max-height:180px;overflow-y:auto;display:flex;gap:7px;justify-content:center;flex-wrap:wrap;margin-bottom:36px;padding:6px 4px;scrollbar-width:thin;scrollbar-color:var(--cyan) transparent}
+.country-tabs-wrap::-webkit-scrollbar{width:3px;height:3px}.country-tabs-wrap::-webkit-scrollbar-thumb{background:var(--cyan);border-radius:4px}
+.country-tab{padding:6px 14px;border-radius:6px;border:1px solid rgba(0,212,255,0.2);background:rgba(5,15,30,0.6);color:rgba(255,255,255,0.6);cursor:pointer;font-size:11px;font-weight:600;transition:all 0.25s;white-space:nowrap;font-family:'Rajdhani',sans-serif}
+.country-tab.active,.country-tab:hover{background:var(--g-neon);color:var(--deep);border-color:transparent;font-weight:700}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.price-card{border-radius:14px;padding:24px;position:relative;overflow:hidden;transition:all 0.4s;background:rgba(5,15,30,0.85)}
+.price-card:nth-child(1){border:1px solid rgba(0,212,255,0.2)}.price-card:nth-child(2){border:1px solid rgba(0,255,136,0.2)}.price-card:nth-child(3){border:1px solid rgba(255,184,0,0.3)}.price-card:nth-child(4){border:1px solid rgba(255,107,0,0.2)}.price-card:nth-child(5){border:1px solid rgba(123,0,255,0.2)}
+.price-card.featured{border:1px solid var(--gold)!important;background:linear-gradient(145deg,rgba(18,69,168,0.25),rgba(5,15,30,0.95))!important;box-shadow:0 0 30px rgba(255,184,0,0.12)}
+.badge-hot{position:absolute;top:12px;right:-22px;background:var(--g-gold);color:var(--deep);font-size:8px;font-weight:800;padding:4px 32px;transform:rotate(45deg);font-family:'Orbitron',sans-serif;letter-spacing:1px}
+.price-card:hover{transform:translateY(-5px)}
+.price-tier-label{font-family:'Orbitron',sans-serif;font-size:8px;letter-spacing:2px;margin-bottom:6px}
+.price-tier-name{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:2px;margin-bottom:12px}
+.invest-box{padding:10px;border-radius:7px;text-align:center;margin-bottom:6px;font-family:'Orbitron',sans-serif;font-size:18px;font-weight:900}
+.arrow-gain{text-align:center;font-size:16px;margin:4px 0;color:rgba(255,255,255,0.25)}
+.gain-box{padding:10px;border-radius:7px;text-align:center;font-family:'Orbitron',sans-serif;font-size:20px;font-weight:900;color:var(--green);background:rgba(0,255,136,0.06);border:1px solid rgba(0,255,136,0.15);margin-bottom:12px}
+.roi-pill{display:inline-block;padding:4px 12px;border-radius:20px;font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;background:rgba(0,255,136,0.08);color:var(--green);border:1px solid rgba(0,255,136,0.2);margin-bottom:14px}
+.price-features{list-style:none;margin-bottom:16px}
+.price-features li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.04);font-size:12px;color:rgba(255,255,255,0.6);display:flex;align-items:center;gap:7px}
+.btn-invest{width:100%;padding:11px;border:none;border-radius:7px;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;letter-spacing:2px;cursor:pointer;transition:all 0.3s}
+.btn-invest:hover{transform:translateY(-2px)}
+
+/* MEDIA SECTION (videos + screenshots) */
+.media-section{padding:70px 60px;background:linear-gradient(180deg,var(--deep),rgba(5,15,30,1))}
+.media-tabs{display:flex;gap:10px;margin-bottom:30px;flex-wrap:wrap}
+.media-tab{padding:9px 22px;border-radius:6px;border:1.5px solid rgba(0,212,255,0.2);background:transparent;color:rgba(255,255,255,0.5);cursor:pointer;font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1.5px;transition:all 0.3s}
+.media-tab.active,.media-tab:hover{background:var(--g-neon);color:var(--deep);border-color:transparent}
+.media-zone{display:none}.media-zone.active{display:block}
+
+/* VIDEO CARDS */
+.video-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.video-card{border-radius:14px;overflow:hidden;transition:all 0.4s}
+.video-card:nth-child(odd){background:rgba(5,15,30,0.92);border:1px solid rgba(0,212,255,0.15)}.video-card:nth-child(even){background:rgba(5,15,30,0.92);border:1px solid rgba(0,255,136,0.15)}
+.video-card:hover{transform:translateY(-5px)}
+.video-card:nth-child(odd):hover{box-shadow:0 16px 40px rgba(0,212,255,0.15)}.video-card:nth-child(even):hover{box-shadow:0 16px 40px rgba(0,255,136,0.15)}
+.video-thumb{width:100%;height:180px;position:relative;display:flex;align-items:center;justify-content:center;cursor:pointer;overflow:hidden}
+.play-btn{width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:22px;color:var(--deep);transition:transform 0.3s;z-index:1;background:var(--g-neon)}
+.video-thumb:hover .play-btn{transform:scale(1.15)}
+.v-name-overlay{position:absolute;bottom:10px;left:12px;font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1px;z-index:1;color:var(--white)}
+.video-info{padding:14px 16px}
+.vc-name{font-family:'Bebas Neue',sans-serif;font-size:20px;letter-spacing:1px;margin-bottom:3px}
+.vc-loc{font-size:10px;color:var(--cyan);letter-spacing:1px;margin-bottom:8px;font-family:'Orbitron',sans-serif}
+.vc-quote{font-size:12px;color:rgba(255,255,255,0.55);line-height:1.6}
+.vc-stars{color:var(--gold);font-size:12px;margin-top:8px}
+
+/* ADD VIDEO / SCREENSHOT ZONE */
+.add-media-zone{border:2px dashed rgba(0,212,255,0.2);border-radius:14px;padding:40px;text-align:center;cursor:pointer;transition:all 0.3s;background:rgba(0,212,255,0.02);grid-column:span 1}
+.add-media-zone:hover{border-color:var(--cyan);background:rgba(0,212,255,0.05)}
+.add-media-zone i{font-size:36px;color:rgba(0,212,255,0.3);margin-bottom:12px;display:block}
+.add-media-zone p{font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1.5px;color:rgba(255,255,255,0.3);margin-bottom:6px}
+.add-media-zone small{font-size:11px;color:rgba(0,212,255,0.4)}
+
+/* SCREENSHOTS GRID */
+.screenshots-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.screenshot-card{border-radius:12px;overflow:hidden;border:1px solid rgba(0,255,136,0.15);background:rgba(5,15,30,0.9);transition:all 0.3s;cursor:pointer}
+.screenshot-card:hover{transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,255,136,0.15)}
+.screenshot-img{width:100%;height:180px;object-fit:cover;display:block}
+.screenshot-placeholder{width:100%;height:180px;background:linear-gradient(135deg,rgba(0,255,136,0.06),rgba(0,212,255,0.06));display:flex;align-items:center;justify-content:center;flex-direction:column;gap:10px}
+.screenshot-placeholder i{font-size:40px;color:rgba(0,255,136,0.3)}
+.screenshot-placeholder p{font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:rgba(255,255,255,0.25)}
+.screenshot-info{padding:12px 14px}
+.sc-client{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px;margin-bottom:2px}
+.sc-amount{font-family:'Orbitron',sans-serif;font-size:14px;font-weight:700;color:var(--green)}
+.sc-date{font-size:11px;color:rgba(255,255,255,0.3);margin-top:4px;font-family:'Orbitron',sans-serif;letter-spacing:1px}
+
+/* CTA */
+.cta-section{padding:80px 60px;text-align:center;position:relative;z-index:1;overflow:hidden}
+.cta-section::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 50% 50%,rgba(0,212,255,0.1),rgba(18,69,168,0.06),transparent 70%)}
+.cta-section h2{font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,5.5vw,80px);letter-spacing:3px;margin-bottom:16px;line-height:1}
+.cta-section p{font-size:15px;color:rgba(255,255,255,0.5);margin-bottom:30px}
+.btn-cta{padding:16px 48px;background:var(--g-neon);color:var(--deep);border:none;border-radius:10px;font-family:'Orbitron',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;cursor:pointer;transition:all 0.3s}.btn-cta:hover{transform:translateY(-3px);box-shadow:var(--shadow-green)}
+
+/* FOOTER */
+footer{padding:50px 60px 24px;background:rgba(3,8,16,1);border-top:1px solid rgba(0,212,255,0.08);position:relative;z-index:1}
+footer::before{content:'';position:absolute;top:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),var(--green),var(--gold),transparent)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:32px}
+.fb-name{font-family:'Orbitron',sans-serif;font-size:13px;font-weight:900;background:var(--g-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent;letter-spacing:2px;margin-bottom:10px}
+.fb-desc{color:rgba(255,255,255,0.35);font-size:13px;line-height:1.7}
+.fl-title{font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--cyan);margin-bottom:14px}
+.fl-links{list-style:none}.fl-links li{margin-bottom:9px}.fl-links a{color:rgba(255,255,255,0.35);text-decoration:none;font-size:13px;transition:color 0.3s}.fl-links a:hover{color:var(--cyan)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,0.04);padding-top:20px;display:flex;justify-content:space-between;font-size:11px;color:rgba(255,255,255,0.18)}
+
+/* ===== MODALS ===== */
+.modal-overlay{display:none;position:fixed;inset:0;z-index:2000;background:rgba(3,8,16,0.96);backdrop-filter:blur(12px);align-items:center;justify-content:center;padding:20px}
+.modal-overlay.active{display:flex}
+.modal-box{background:linear-gradient(145deg,rgba(5,15,30,0.99),rgba(13,46,107,0.25));border:1px solid rgba(0,212,255,0.2);border-radius:18px;padding:40px;width:100%;max-width:580px;position:relative;max-height:92vh;overflow-y:auto;box-shadow:0 0 60px rgba(0,212,255,0.12)}
+.modal-box::-webkit-scrollbar{width:3px}.modal-box::-webkit-scrollbar-thumb{background:var(--cyan);border-radius:4px}
+.modal-box::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--cyan),var(--green),var(--gold))}
+.modal-close{position:absolute;top:16px;right:16px;background:rgba(255,255,255,0.06);border:none;color:var(--white);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:14px;transition:all 0.3s}.modal-close:hover{background:rgba(255,23,68,0.3)}
+.modal-title{font-family:'Bebas Neue',sans-serif;font-size:34px;letter-spacing:2px;margin-bottom:4px}
+.modal-sub{color:rgba(255,255,255,0.35);font-size:11px;margin-bottom:28px;font-family:'Orbitron',sans-serif;letter-spacing:1.5px}
+
+/* FORM FIELDS */
+.form-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form-group{margin-bottom:16px}
+.form-group label{display:block;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;letter-spacing:1.5px;color:var(--cyan);margin-bottom:7px}
+.form-group input,.form-group select{width:100%;padding:12px 14px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.18);border-radius:8px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:14px;font-weight:500;transition:all 0.3s}
+.form-group input:focus,.form-group select:focus{outline:none;border-color:var(--cyan);background:rgba(0,212,255,0.07);box-shadow:0 0 16px rgba(0,212,255,0.12)}
+.form-group input::placeholder{color:rgba(255,255,255,0.18)}
+.form-group select option{background:#050F1E;color:var(--white)}
+.phone-row{display:flex;gap:6px;align-items:stretch}
+.phone-prefix-sel{width:48px;min-width:48px;max-width:48px;flex-shrink:0;padding:10px 2px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.18);border-radius:8px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:11px;text-align:center;cursor:pointer;appearance:none;-webkit-appearance:none;overflow:hidden;text-overflow:clip}
+.phone-prefix-sel:focus{outline:none;border-color:var(--cyan)}
+.phone-prefix-sel option{font-size:12px;padding:4px}
+.phone-input-field{flex:1;min-width:0;width:100%;padding:12px 14px;background:rgba(0,212,255,0.06);border:1.5px solid rgba(0,212,255,0.3);border-radius:8px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:16px;font-weight:600;letter-spacing:1px;-moz-appearance:textfield}
+.phone-input-field::-webkit-outer-spin-button,.phone-input-field::-webkit-inner-spin-button{-webkit-appearance:none;margin:0}
+.phone-input-field:focus{outline:none;border-color:var(--cyan);background:rgba(0,212,255,0.1);box-shadow:0 0 16px rgba(0,212,255,0.15)}
+.phone-input-field::placeholder{color:rgba(255,255,255,0.2);font-weight:400;font-size:13px}
+.phone-hint{font-size:10px;color:rgba(0,212,255,0.5);margin-top:5px;font-family:'Orbitron',sans-serif;letter-spacing:1px;height:14px}
+.amount-row{display:flex;gap:8px}
+.amount-input{flex:2;padding:12px 14px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.18);border-radius:8px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:14px}
+.amount-input:focus{outline:none;border-color:var(--cyan)}
+.devise-select{flex:1;min-width:95px;padding:12px 8px;background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.18);border-radius:8px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:13px}
+.devise-select:focus{outline:none;border-color:var(--cyan)}
+/* Payment method */
+.payment-methods-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:6px}
+.pm-option{display:none}.pm-label{padding:10px 8px;border-radius:8px;border:1.5px solid rgba(0,212,255,0.15);background:rgba(5,15,30,0.6);cursor:pointer;text-align:center;transition:all 0.3s;display:block}
+.pm-label:hover{border-color:rgba(0,212,255,0.4)}
+.pm-option:checked+.pm-label{border-color:var(--cyan);background:rgba(0,212,255,0.1);box-shadow:0 0 12px rgba(0,212,255,0.2)}
+.pm-icon{font-size:20px;display:block;margin-bottom:4px}.pm-name{font-family:'Orbitron',sans-serif;font-size:8px;letter-spacing:1px;color:rgba(255,255,255,0.6)}
+.pm-option:checked+.pm-label .pm-name{color:var(--cyan)}
+/* PIN field highlighted */
+.pin-group label{color:var(--gold)!important}
+.pin-input{border-color:rgba(255,184,0,0.3)!important;letter-spacing:6px;text-align:center;font-size:20px!important;font-weight:900!important}
+.pin-input:focus{border-color:var(--gold)!important;background:rgba(255,184,0,0.05)!important;box-shadow:0 0 16px rgba(255,184,0,0.15)!important}
+.pin-warning{font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1.5px;color:rgba(255,184,0,0.7);margin-top:5px;display:flex;align-items:center;gap:5px}
+/* Photo zone */
+.photo-zone{border:2px dashed rgba(0,212,255,0.18);border-radius:12px;padding:20px;text-align:center;cursor:pointer;transition:all 0.3s;background:rgba(0,212,255,0.02)}
+.photo-zone:hover{border-color:var(--cyan);background:rgba(0,212,255,0.04)}
+.photo-zone i{font-size:32px;color:rgba(0,212,255,0.25);margin-bottom:8px;display:block}
+.photo-zone p{font-size:12px;color:rgba(255,255,255,0.25)}.photo-zone small{font-size:10px;color:rgba(0,212,255,0.4)}
+#photoPreview{width:100%;max-width:160px;border-radius:10px;margin-top:10px;display:none;border:2px solid var(--cyan)}
+#videoCapture{width:100%;border-radius:10px;display:none;margin-top:10px}
+.photo-btns{display:flex;gap:7px;justify-content:center;margin-top:8px;flex-wrap:wrap}
+.btn-photo{padding:6px 14px;border-radius:6px;font-size:10px;font-weight:700;cursor:pointer;transition:all 0.3s;border:1.5px solid;font-family:'Orbitron',sans-serif;letter-spacing:1px}
+.btn-camera{border-color:var(--cyan);color:var(--cyan);background:transparent}.btn-snap{border-color:var(--green);color:var(--green);background:transparent;display:none}.btn-upload-file{border-color:rgba(255,255,255,0.2);color:rgba(255,255,255,0.4);background:transparent}
+.btn-submit{width:100%;padding:14px;background:var(--g-neon);color:var(--deep);border:none;border-radius:10px;font-family:'Orbitron',sans-serif;font-size:11px;font-weight:700;letter-spacing:2px;cursor:pointer;transition:all 0.3s;margin-top:4px}.btn-submit:hover{transform:translateY(-2px);box-shadow:var(--shadow-green)}
+.success-msg{display:none;text-align:center;padding:20px}
+.success-msg i{font-size:56px;color:var(--green);margin-bottom:14px;display:block}
+.success-msg h3{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:2px;margin-bottom:8px}
+.success-msg p{color:rgba(255,255,255,0.45);font-size:13px;line-height:1.6}
+.wa-sent-note{margin-top:12px;padding:10px;background:rgba(37,211,102,0.08);border:1px solid rgba(37,211,102,0.25);border-radius:8px;font-size:12px;color:rgba(37,211,102,0.8);display:flex;align-items:center;gap:8px}
+
+/* ADMIN */
+#adminPanel{display:none;min-height:100vh;background:var(--deep);padding-top:72px}
+.admin-header{background:rgba(3,8,16,0.98);padding:0 40px;height:66px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid rgba(0,212,255,0.15);position:fixed;width:100%;top:0;z-index:100}
+.admin-header::after{content:'';position:absolute;bottom:0;left:0;width:100%;height:1px;background:linear-gradient(90deg,transparent,var(--cyan),var(--green),transparent)}
+.admin-title{font-family:'Orbitron',sans-serif;font-size:13px;font-weight:700;color:var(--cyan);letter-spacing:2px}
+.admin-body{padding:32px}
+.admin-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:32px}
+.admin-stat{border-radius:12px;padding:18px;position:relative;overflow:hidden;border:1px solid}
+.admin-stat:nth-child(1){background:rgba(0,212,255,0.04);border-color:rgba(0,212,255,0.18)}.admin-stat:nth-child(2){background:rgba(0,255,136,0.04);border-color:rgba(0,255,136,0.18)}.admin-stat:nth-child(3){background:rgba(255,184,0,0.04);border-color:rgba(255,184,0,0.18)}.admin-stat:nth-child(4){background:rgba(255,107,0,0.04);border-color:rgba(255,107,0,0.18)}
+.admin-stat .si{font-size:22px;margin-bottom:8px}.admin-stat .sv{font-family:'Orbitron',sans-serif;font-size:26px;font-weight:900}
+.admin-stat:nth-child(1) .sv{color:var(--cyan)}.admin-stat:nth-child(2) .sv{color:var(--green)}.admin-stat:nth-child(3) .sv{color:var(--gold)}.admin-stat:nth-child(4) .sv{color:var(--orange)}
+.admin-stat .sl{font-size:10px;color:rgba(255,255,255,0.35);margin-top:3px;font-family:'Orbitron',sans-serif;letter-spacing:1px}
+.as-title{font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:2px;color:var(--cyan);margin-bottom:18px;display:flex;align-items:center;gap:10px}
+.clients-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(360px,1fr));gap:18px}
+.client-card{background:rgba(5,15,30,0.9);border:1px solid rgba(0,212,255,0.12);border-radius:14px;overflow:hidden;transition:all 0.3s}
+.client-card:hover{border-color:rgba(0,212,255,0.3)}
+.cch{background:linear-gradient(135deg,rgba(13,46,107,0.5),rgba(0,212,255,0.06));padding:16px 18px;display:flex;align-items:center;gap:12px}
+.c-avatar{width:48px;height:48px;border-radius:50%;background:var(--g-neon);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-size:16px;font-weight:900;color:var(--deep);overflow:hidden;flex-shrink:0;border:2px solid rgba(0,212,255,0.25)}
+.c-avatar img{width:100%;height:100%;object-fit:cover}
+.c-name{font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:1px}
+.c-email{font-size:11px;color:rgba(255,255,255,0.35);font-family:'Orbitron',sans-serif;font-size:9px}
+.ccb{padding:14px 18px}
+.cdr{display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.04);font-size:12px}
+.cdr .lbl{color:rgba(255,255,255,0.3);font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1px}
+.cdr .val{font-weight:600}
+.invoice-zone{padding:12px 18px 18px}
+.inv-title{font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--cyan);margin-bottom:8px}
+.inv-card{background:rgba(0,212,255,0.02);border-radius:9px;padding:12px;border:1px solid rgba(0,212,255,0.08)}
+.inv-row{display:flex;justify-content:space-between;margin-bottom:5px;font-size:12px}
+.inv-row .lbl{color:rgba(255,255,255,0.3)}
+.inv-status-btns{display:flex;gap:7px;margin-top:10px}
+.btn-paid{flex:1;padding:8px;border:1.5px solid var(--green);background:transparent;color:var(--green);border-radius:6px;font-size:10px;font-weight:700;cursor:pointer;transition:all 0.3s;font-family:'Orbitron',sans-serif;letter-spacing:1px}.btn-paid.active,.btn-paid:hover{background:var(--green);color:var(--deep)}
+.btn-unpaid{flex:1;padding:8px;border:1.5px solid var(--red);background:transparent;color:var(--red);border-radius:6px;font-size:10px;font-weight:700;cursor:pointer;transition:all 0.3s;font-family:'Orbitron',sans-serif;letter-spacing:1px}.btn-unpaid.active,.btn-unpaid:hover{background:var(--red);color:white}
+.status-badge{display:inline-flex;align-items:center;gap:5px;padding:3px 10px;border-radius:4px;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;margin-top:7px;letter-spacing:1px}
+.status-paid{background:rgba(0,255,136,0.08);color:var(--green);border:1px solid rgba(0,255,136,0.2)}.status-unpaid{background:rgba(255,23,68,0.08);color:var(--red);border:1px solid rgba(255,23,68,0.2)}.status-pending{background:rgba(255,184,0,0.08);color:var(--gold);border:1px solid rgba(255,184,0,0.2)}
+.btn-print-invoice{width:100%;margin-top:8px;padding:8px;background:rgba(0,212,255,0.05);border:1px solid rgba(0,212,255,0.15);color:var(--white);border-radius:6px;font-size:10px;font-weight:600;cursor:pointer;transition:all 0.3s;font-family:'Orbitron',sans-serif;letter-spacing:1px}.btn-print-invoice:hover{background:rgba(0,212,255,0.12);border-color:var(--cyan)}
+.btn-pending{flex:1;padding:8px;border:1.5px solid rgba(255,184,0,.4);background:transparent;color:var(--gold);border-radius:6px;font-size:9px;font-weight:700;cursor:pointer;transition:all .3s;font-family:'Orbitron',sans-serif}.btn-pending.active,.btn-pending:hover{background:var(--gold);color:var(--deep)}
+.btn-admin-logout{padding:8px 18px;background:rgba(255,23,68,0.08);border:1px solid rgba(255,23,68,0.22);color:var(--red);border-radius:6px;cursor:pointer;font-size:10px;font-weight:600;transition:all 0.3s;font-family:'Orbitron',sans-serif;letter-spacing:1px}.btn-admin-logout:hover{background:rgba(255,23,68,0.2)}
+.invoice-print-content{background:white;color:#111;border-radius:10px;padding:36px;font-family:'Rajdhani',sans-serif}
+.invoice-print-header{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:28px}
+.invoice-company h2{font-size:20px;font-weight:900;color:#0D2E6B}
+.invoice-num h3{font-size:16px;color:#0D2E6B;font-weight:700;text-align:right}
+.invoice-table{width:100%;border-collapse:collapse;margin:20px 0}.invoice-table th{background:#0D2E6B;color:white;padding:9px 12px;font-size:11px;text-align:left}.invoice-table td{padding:9px 12px;font-size:12px;border-bottom:1px solid #eee}.invoice-total-row{background:#f5f5f5;font-weight:700}
+.invoice-print-footer{border-top:2px solid #0D2E6B;padding-top:12px;margin-top:18px;font-size:10px;color:#999;text-align:center}
+.stamp-paid{color:green;border:5px solid green;padding:4px 12px;border-radius:4px;display:inline-block}.stamp-unpaid{color:red;border:5px solid red;padding:4px 12px;border-radius:4px;display:inline-block}
+.btn-print{padding:10px 24px;background:#0D2E6B;color:white;border:none;border-radius:7px;cursor:pointer;font-size:13px;font-weight:700;margin-top:12px;font-family:'Rajdhani',sans-serif}
+.wa-btn{padding:10px 24px;background:#25D366;color:white;border:none;border-radius:7px;cursor:pointer;font-size:13px;font-weight:700;margin-top:12px;font-family:'Rajdhani',sans-serif;display:inline-flex;align-items:center;gap:8px}.wa-btn:hover{background:#128C7E}
+
+@media(max-width:1100px){.hero-inner{grid-template-columns:1fr}.hero-right{display:none}.features-section,.tarifs-section,.media-section,.cta-section{padding:60px 40px}footer{padding:48px 40px 20px}.footer-grid{grid-template-columns:1fr 1fr}.admin-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:768px){nav{padding:0 20px}.nav-links{display:none}.hero{padding:110px 24px 50px}.markets-strip{padding:18px 24px}.features-section,.tarifs-section,.media-section,.cta-section{padding:48px 20px}footer{padding:36px 20px 18px}.footer-grid{grid-template-columns:1fr}.modal-box{padding:28px 18px}.form-row{grid-template-columns:1fr}.admin-body{padding:18px}.admin-grid{grid-template-columns:repeat(2,1fr)}.payment-methods-grid{grid-template-columns:repeat(2,1fr)}}
+</style>
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<div class="cursor-ring" id="cursorRing"></div>
+<canvas id="particles"></canvas>
+
+<!-- TICKER TOP -->
+<div class="ticker-top"><div class="ticker-content" id="topTicker"></div></div>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo" onclick="document.getElementById('logoFileInput').click()" title="Cliquer pour changer le logo">
+    <div class="logo-circle" id="logoCircle"><span id="logoText">GI</span><img id="logoImgEl" alt=""></div>
+    <input type="file" id="logoFileInput" accept="image/*" style="display:none" onchange="handleLogoUpload(event)">
+    <div><div class="brand-name" style="display:flex;align-items:center;gap:8px"><img id="logoNavImg" alt="" style="display:none;width:26px;height:26px;border-radius:5px;object-fit:cover;border:1.5px solid rgba(255,184,0,.5)">GLOBAL INVESTISSEMENT</div><div class="brand-sub">Trading & Finance Mondiale</div></div>
+  </div>
+  <div class="nav-links">
+    <a href="#accueil">Accueil</a><a href="#features">Avantages</a><a href="#tarifs">Tarifs</a><a href="#media">Témoignages</a><a href="#contact">Contact</a>
+  </div>
+  <div class="nav-btns">
+    <button class="btn-nav btn-login" onclick="openModal('loginModal')">CONNEXION</button>
+    <button class="btn-nav btn-register" onclick="openModal('registerModal')">S'INSCRIRE</button>
+  </div>
+</nav>
+
+<!-- MAIN SITE -->
+<div id="mainSite">
+
+<!-- HERO -->
+<section class="hero" id="accueil">
+  <div class="grid-deco"></div>
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-tag"><div class="blink"></div><span>MARCHÉS EN DIRECT — 195 PAYS</span></div>
+      <h1><span class="l1">INVEST</span><span class="l2">TRADE</span><span class="l3">PROFIT</span></h1>
+      <p class="hero-desc">Rejoignez Global Investissement — la plateforme de trading et d'investissement présente dans 195 pays. Des rendements garantis, des fonds sécurisés, une transparence totale.</p>
+      <div class="hero-btns">
+        <button class="btn-primary" onclick="openModal('registerModal')"><i class="fas fa-rocket" style="margin-right:8px"></i>INVESTIR MAINTENANT</button>
+        <button class="btn-secondary" onclick="document.getElementById('tarifs').scrollIntoView({behavior:'smooth'})"><i class="fas fa-chart-line" style="margin-right:8px"></i>VOIR LES TARIFS</button>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><div class="hstat-val" data-target="12400">0</div><div class="hstat-lbl">INVESTISSEURS</div></div>
+        <div class="hstat"><div class="hstat-val" data-target="18">0</div><div class="hstat-lbl">% REND./MOIS</div></div>
+        <div class="hstat"><div class="hstat-val" data-target="195">0</div><div class="hstat-lbl">PAYS</div></div>
+        <div class="hstat"><div class="hstat-val" data-target="4">0</div><div class="hstat-lbl">M$ GÉRÉS</div></div>
+      </div>
+    </div>
+    <!-- COMPACT TRADING WIDGET -->
+    <div class="hero-right">
+      <div class="live-cards-row">
+        <div class="live-card"><div class="live-asset">BTC/USD</div><div class="live-price up" id="btcPrice">$67,240</div><div class="live-chg" style="color:var(--green)"><i class="fas fa-arrow-up"></i>+2.41%</div><svg class="mini-chart" viewBox="0 0 120 24"><path d="M0,20 L15,17 L30,14 L45,16 L60,10 L75,7 L90,9 L105,4 L120,2" stroke="#00FF88" stroke-width="1.5" fill="none"/></svg></div>
+        <div class="live-card"><div class="live-asset">ETH/USD</div><div class="live-price up">$3,580</div><div class="live-chg" style="color:var(--green)"><i class="fas fa-arrow-up"></i>+1.83%</div><svg class="mini-chart" viewBox="0 0 120 24"><path d="M0,18 L15,15 L30,17 L45,12 L60,14 L75,9 L90,6 L105,8 L120,4" stroke="#00FF88" stroke-width="1.5" fill="none"/></svg></div>
+        <div class="live-card"><div class="live-asset">XAU/USD</div><div class="live-price gold">$2,340</div><div class="live-chg" style="color:var(--green)"><i class="fas fa-arrow-up"></i>+0.92%</div><svg class="mini-chart" viewBox="0 0 120 24"><path d="M0,19 L15,16 L30,14 L45,15 L60,11 L75,8 L90,10 L105,6 L120,3" stroke="#FFB800" stroke-width="1.5" fill="none"/></svg></div>
+        <div class="live-card"><div class="live-asset">S&P 500</div><div class="live-price" style="color:var(--red)">5,204</div><div class="live-chg" style="color:var(--red)"><i class="fas fa-arrow-down"></i>-0.31%</div><svg class="mini-chart" viewBox="0 0 120 24"><path d="M0,4 L15,6 L30,5 L45,8 L60,10 L75,9 L90,13 L105,15 L120,18" stroke="#FF1744" stroke-width="1.5" fill="none"/></svg></div>
+      </div>
+      <!-- COMPACT CANDLESTICK CHART -->
+      <div class="compact-chart-box">
+        <div class="compact-chart-title"><span><div class="blink" style="display:inline-block;margin-right:6px"></div>PORTFOLIO GLOBAL</span><span style="color:var(--green)">+18.4%</span></div>
+        <canvas id="compactChart" class="compact-chart-canvas"></canvas>
+        <div class="chart-row-mini">
+          <div class="cri"><div class="cri-l">OUVERT</div><div class="cri-v cyan">$4.18M</div></div>
+          <div class="cri"><div class="cri-l">HAUT</div><div class="cri-v up">$4.32M</div></div>
+          <div class="cri"><div class="cri-l">BAS</div><div class="cri-v" style="color:var(--red)">$4.05M</div></div>
+          <div class="cri"><div class="cri-l">ROI</div><div class="cri-v gold">18.4%</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKETS STRIP -->
+<div class="markets-strip">
+  <div class="mstrip-inner">
+    <div class="mcard"><div class="mc-sym" style="color:var(--gold)">₿ BTC</div><div class="mc-pr" style="color:var(--gold)">$67,240</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+2.41%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--cyan)">Ξ ETH</div><div class="mc-pr" style="color:var(--cyan)">$3,580</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+1.83%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--green)">S&P 500</div><div class="mc-pr" style="color:var(--green)">5,204</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+0.94%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--gold)">XAU OR</div><div class="mc-pr" style="color:var(--gold)">$2,340</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+0.92%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--orange)">NASDAQ</div><div class="mc-pr" style="color:var(--orange)">18,210</div><div class="mc-ch down"><i class="fas fa-arrow-down"></i>-0.31%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--purple)">◎ SOL</div><div class="mc-pr" style="color:var(--purple)">$168</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+4.2%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--pink)">BNB</div><div class="mc-pr" style="color:var(--pink)">$580</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+3.1%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--cyan)">EUR/USD</div><div class="mc-pr" style="color:var(--cyan)">1.0842</div><div class="mc-ch up"><i class="fas fa-arrow-up"></i>+0.12%</div></div>
+    <div class="mcard"><div class="mc-sym" style="color:var(--green)">USDT</div><div class="mc-pr" style="color:var(--green)">$1.00</div><div class="mc-ch up">Stable</div></div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="features-section" id="features">
+  <div class="grid-deco"></div>
+  <div class="sec-label">NOS AVANTAGES</div>
+  <h2 class="sec-title">POURQUOI NOUS <span style="background:var(--g-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent">CHOISIR</span></h2>
+  <p class="sec-sub">Une infrastructure de trading professionnelle accessible à tous dans le monde entier.</p>
+  <div class="feat-grid">
+    <div class="feat-card"><span class="feat-icon">🔐</span><h3 class="feat-title">SÉCURITÉ TOTALE</h3><p class="feat-desc">Chiffrement bancaire militaire. Vos fonds sont protégés 24/7 par notre système de garde multi-signatures.</p></div>
+    <div class="feat-card"><span class="feat-icon">📊</span><h3 class="feat-title">TRADING ALGO</h3><p class="feat-desc">Nos algorithmes de trading automatisés opèrent 24/7 sur les cryptos, forex et actions mondiales.</p></div>
+    <div class="feat-card"><span class="feat-icon">💰</span><h3 class="feat-title">RENDEMENTS GARANTIS</h3><p class="feat-desc">Jusqu'à 20% de rendement mensuel garanti. Plus votre investissement est élevé, plus vos gains sont importants.</p></div>
+    <div class="feat-card"><span class="feat-icon">⚡</span><h3 class="feat-title">RETRAITS EXPRESS</h3><p class="feat-desc">Retirez vos profits en 24h via Mobile Money, virement SWIFT, crypto ou Western Union.</p></div>
+    <div class="feat-card"><span class="feat-icon">🌐</span><h3 class="feat-title">195 PAYS</h3><p class="feat-desc">Opérations dans 195 pays sur tous les continents. Tarifs et devises adaptés à chaque marché local.</p></div>
+    <div class="feat-card"><span class="feat-icon">🎖️</span><h3 class="feat-title">VIP MANAGER</h3><p class="feat-desc">Un gestionnaire VIP dédié disponible 24/7 pour les investisseurs Gold, Platinum et Diamant.</p></div>
+  </div>
+</section>
+
+<!-- TARIFS -->
+<section class="tarifs-section" id="tarifs">
+  <div class="grid-deco"></div>
+  <div class="sec-label">GRILLES TARIFAIRES</div>
+  <h2 class="sec-title">PLANS D'<span style="background:var(--g-neon);-webkit-background-clip:text;-webkit-text-fill-color:transparent">INVESTISSEMENT</span></h2>
+  <p class="sec-sub">Sélectionnez votre pays — 195 pays disponibles avec tarifs adaptés.</p>
+  <div class="country-search-wrap">
+    <i class="fas fa-search search-icon-pos"></i>
+    <input class="country-search" id="countrySearch" type="text" placeholder="Rechercher un pays..." oninput="filterCountries(this.value)">
+  </div>
+  <div class="country-tabs-wrap" id="countryTabsWrap"></div>
+  <div id="pricingContainer" class="pricing-grid"></div>
+</section>
+
+<!-- MEDIA SECTION -->
+<section class="media-section" id="media">
+  <div class="grid-deco"></div>
+  <div class="sec-label">PREUVES & TÉMOIGNAGES</div>
+  <h2 class="sec-title">NOS <span style="background:var(--g-fire);-webkit-background-clip:text;-webkit-text-fill-color:transparent">CLIENTS</span> PARLENT</h2>
+  <p class="sec-sub">Vidéos de témoignages et captures d'écran de dépôts de nos investisseurs actifs.</p>
+
+  <div class="media-tabs">
+    <button class="media-tab active" onclick="switchMedia('videos',this)"><i class="fas fa-play-circle" style="margin-right:6px"></i>VIDÉOS CLIENTS</button>
+    <button class="media-tab" onclick="switchMedia('screenshots',this)"><i class="fas fa-camera" style="margin-right:6px"></i>CAPTURES DE DÉPÔTS</button>
+  </div>
+
+  <!-- VIDEOS ZONE -->
+  <div class="media-zone active" id="zone-videos">
+    <div class="video-grid" id="videoGrid">
+      <div class="video-card"><div class="video-thumb" onclick="playVideo(this)"><div class="play-btn"><i class="fas fa-play"></i></div><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,46,107,0.92),rgba(0,212,255,0.08))"></div><div class="v-name-overlay">Jean-Pierre M. — Cameroun</div></div><div class="video-info"><div class="vc-name">Jean-Pierre Mballa</div><div class="vc-loc">🇨🇲 Douala, Cameroun</div><p class="vc-quote">"En 3 mois, j'ai doublé mon capital. Global Investissement est la meilleure décision de ma vie !"</p><div class="vc-stars">★★★★★</div></div></div>
+      <div class="video-card"><div class="video-thumb" onclick="playVideo(this)"><div class="play-btn"><i class="fas fa-play"></i></div><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(0,80,40,0.92),rgba(0,255,136,0.08))"></div><div class="v-name-overlay">Aminata D. — Sénégal</div></div><div class="video-info"><div class="vc-name">Aminata Diallo</div><div class="vc-loc">🇸🇳 Dakar, Sénégal</div><p class="vc-quote">"Mes retraits arrivent toujours à temps. Je recommande à toute ma famille et mes amis !"</p><div class="vc-stars">★★★★★</div></div></div>
+      <div class="video-card"><div class="video-thumb" onclick="playVideo(this)"><div class="play-btn"><i class="fas fa-play"></i></div><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(80,60,0,0.92),rgba(255,184,0,0.08))"></div><div class="v-name-overlay">Kofi A. — Côte d'Ivoire</div></div><div class="video-info"><div class="vc-name">Kofi Asante</div><div class="vc-loc">🇨🇮 Abidjan, Côte d'Ivoire</div><p class="vc-quote">"De 25,000 FCFA à 800,000 FCFA en 8 mois ! C'est incroyable !"</p><div class="vc-stars">★★★★★</div></div></div>
+      <div class="video-card"><div class="video-thumb" onclick="playVideo(this)"><div class="play-btn"><i class="fas fa-play"></i></div><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(60,0,80,0.92),rgba(123,0,255,0.08))"></div><div class="v-name-overlay">Sophie L. — France</div></div><div class="video-info"><div class="vc-name">Sophie Laurent</div><div class="vc-loc">🇫🇷 Paris, France</div><p class="vc-quote">"Retraitée, je perçois un revenu mensuel stable. Merci infiniment Global Investissement."</p><div class="vc-stars">★★★★★</div></div></div>
+      <div class="video-card"><div class="video-thumb" onclick="playVideo(this)"><div class="play-btn"><i class="fas fa-play"></i></div><div style="position:absolute;inset:0;background:linear-gradient(135deg,rgba(13,46,107,0.92),rgba(0,212,255,0.08))"></div><div class="v-name-overlay">Ibrahim T. — Nigeria</div></div><div class="video-info"><div class="vc-name">Ibrahim Tunde</div><div class="vc-loc">🇳🇬 Lagos, Nigeria</div><p class="vc-quote">"1 year of consistent returns. The team is professional and trustworthy. Best platform!"</p><div class="vc-stars">★★★★★</div></div></div>
+      <!-- Zone ajout vidéo admin -->
+      <div class="add-media-zone" id="addVideoZone" onclick="document.getElementById('addVideoInput').click()" style="display:none">
+        <i class="fas fa-plus-circle"></i>
+        <p>AJOUTER UNE VIDÉO</p>
+        <small>Upload depuis votre appareil (MP4, MOV, WEBM)</small>
+        <input type="file" id="addVideoInput" accept="video/*" style="display:none" onchange="addVideoFromDevice(event)">
+      </div>
+    </div>
+  </div>
+
+  <!-- SCREENSHOTS ZONE -->
+  <div class="media-zone" id="zone-screenshots">
+    <div class="screenshots-grid" id="screenshotsGrid">
+      <!-- Placeholder screenshots -->
+      <div class="screenshot-card"><div class="screenshot-placeholder"><i class="fas fa-mobile-alt"></i><p>DÉPÔT MTN MONEY</p></div><div class="screenshot-info"><div class="sc-client">Jean-Pierre M.</div><div class="sc-amount">+150,000 FCFA</div><div class="sc-date">15/01/2025</div></div></div>
+      <div class="screenshot-card"><div class="screenshot-placeholder" style="background:linear-gradient(135deg,rgba(0,255,136,0.06),rgba(0,212,255,0.06))"><i class="fas fa-wallet" style="color:rgba(0,255,136,0.35)"></i><p>DÉPÔT ORANGE MONEY</p></div><div class="screenshot-info"><div class="sc-client">Aminata D.</div><div class="sc-amount">+85,000 FCFA</div><div class="sc-date">22/01/2025</div></div></div>
+      <div class="screenshot-card"><div class="screenshot-placeholder" style="background:linear-gradient(135deg,rgba(255,184,0,0.06),rgba(255,107,0,0.06))"><i class="fas fa-bitcoin" style="color:rgba(255,184,0,0.35)"></i><p>DÉPÔT CRYPTO USDT</p></div><div class="screenshot-info"><div class="sc-client">Ibrahim T.</div><div class="sc-amount">+$500 USDT</div><div class="sc-date">08/02/2025</div></div></div>
+      <div class="screenshot-card"><div class="screenshot-placeholder" style="background:linear-gradient(135deg,rgba(123,0,255,0.06),rgba(255,0,128,0.06))"><i class="fas fa-university" style="color:rgba(123,0,255,0.35)"></i><p>VIREMENT BANCAIRE</p></div><div class="screenshot-info"><div class="sc-client">Sophie L.</div><div class="sc-amount">+€1,200</div><div class="sc-date">14/02/2025</div></div></div>
+      <!-- Zone ajout screenshot admin -->
+      <div class="add-media-zone" id="addScreenshotZone" onclick="document.getElementById('addScreenshotInput').click()" style="display:none">
+        <i class="fas fa-image"></i>
+        <p>AJOUTER UNE CAPTURE</p>
+        <small>Cliquez pour uploader (JPG, PNG)</small>
+        <input type="file" id="addScreenshotInput" accept="image/*" style="display:none" onchange="addScreenshot(event)">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" id="contact">
+  <div class="grid-deco"></div>
+  <h2>COMMENCEZ À <span style="background:var(--g-neon);-webkit-background-clip:text;-webkit-text-fill-color:transparent">TRADER</span><br>DÈS AUJOURD'HUI</h2>
+  <p>195 pays • Rendements garantis • Retraits en 24h • Support 24/7</p>
+  <button class="btn-cta" onclick="openModal('registerModal')"><i class="fas fa-rocket" style="margin-right:10px"></i>CRÉER MON COMPTE GRATUITEMENT</button>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div><div class="fb-name">GLOBAL INVESTISSEMENT</div><p class="fb-desc">Votre partenaire de trading et d'investissement de confiance. 195 pays, rendements garantis, transparence totale.</p></div>
+    <div><div class="fl-title">NAVIGATION</div><ul class="fl-links"><li><a href="#accueil">Accueil</a></li><li><a href="#features">Avantages</a></li><li><a href="#tarifs">Tarifs</a></li><li><a href="#media">Témoignages</a></li></ul></div>
+    <div><div class="fl-title">SERVICES</div><ul class="fl-links"><li><a href="#">Crypto Trading</a></li><li><a href="#">Forex & Actions</a></li><li><a href="#">Immobilier</a></li><li><a href="#">Épargne</a></li></ul></div>
+    <div><div class="fl-title">CONTACT</div><ul class="fl-links"><li><a href="#"><i class="fas fa-envelope" style="color:var(--cyan);margin-right:7px"></i><span class="__cf_email__" data-cfemail="345d5a525b7453585b5655585d5a425147401a575b59">[email&#160;protected]</span></a></li><li><a href="#"><i class="fab fa-whatsapp" style="color:var(--green);margin-right:7px"></i>+237 600 000 000</a></li><li><a href="#"><i class="fab fa-telegram" style="color:var(--cyan);margin-right:7px"></i>@GlobalInvest</a></li></ul></div>
+  </div>
+  <div class="footer-bottom"><span>© 2025 Global Investissement. Tous droits réservés.</span><span style="color:rgba(255,184,0,0.3)">Investir comporte des risques.</span></div>
+</footer>
+</div><!-- end mainSite -->
+
+<!-- ===== ADMIN PANEL ===== -->
+<div id="adminPanel">
+  <div class="admin-header">
+    <div style="display:flex;align-items:center;gap:12px">
+      <div id="adminLogoWrap" style="width:40px;height:40px;border-radius:50%;background:var(--g-neon);display:flex;align-items:center;justify-content:center;font-family:'Orbitron',sans-serif;font-size:13px;font-weight:900;color:var(--deep);overflow:hidden;cursor:pointer;border:2px solid rgba(0,212,255,0.3)" onclick="document.getElementById('adminLogoInput').click()">
+        <span id="adminLogoText">GI</span><img id="adminLogoImg" style="display:none;width:100%;height:100%;object-fit:cover" alt="">
+      </div>
+      <input type="file" id="adminLogoInput" accept="image/*" style="display:none" onchange="handleLogoUpload(event)">
+      <div><div class="admin-title">GLOBAL INVESTISSEMENT — ADMIN</div><div style="font-size:9px;color:rgba(0,212,255,0.4);letter-spacing:2px;font-family:'Orbitron',sans-serif">TABLEAU DE BORD</div></div>
+    </div>
+    <div style="display:flex;gap:10px;align-items:center">
+      <button style="padding:7px 14px;background:rgba(0,255,136,0.08);border:1px solid rgba(0,255,136,0.2);color:var(--green);border-radius:6px;cursor:pointer;font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:1px" onclick="openModal('mediaModal')"><i class="fas fa-plus"></i> AJOUTER MEDIA</button>
+      <button class="btn-admin-logout" onclick="adminLogout()"><i class="fas fa-sign-out-alt"></i> QUITTER</button>
+    </div>
+  </div>
+  <div class="admin-body">
+    <!-- WHATSAPP CONFIG -->
+    <div style="background:rgba(37,211,102,0.05);border:1px solid rgba(37,211,102,0.2);border-radius:10px;padding:16px;margin-bottom:14px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <i class="fab fa-whatsapp" style="font-size:24px;color:#25D366"></i>
+      <div style="flex:1;min-width:200px">
+        <div style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:#25D366;margin-bottom:6px">NUMÉRO WHATSAPP ADMIN</div>
+        <input type="tel" id="adminWhatsApp" placeholder="+237600000000" value="" style="width:100%;max-width:260px;padding:8px 12px;background:rgba(37,211,102,0.05);border:1px solid rgba(37,211,102,0.2);border-radius:7px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:14px" onchange="saveWaNumber()">
+      </div>
+      <div style="font-size:12px;color:rgba(255,255,255,0.3)">Les formulaires clients seront envoyés sur ce numéro via WhatsApp</div>
+    </div>
+    <!-- FACEBOOK CONFIG -->
+    <div style="background:rgba(24,119,242,0.05);border:1px solid rgba(24,119,242,0.25);border-radius:10px;padding:16px;margin-bottom:20px;display:flex;align-items:center;gap:16px;flex-wrap:wrap">
+      <i class="fab fa-facebook" style="font-size:24px;color:#1877F2"></i>
+      <div style="flex:1;min-width:200px">
+        <div style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:#1877F2;margin-bottom:6px">LIEN / PAGE FACEBOOK</div>
+        <input type="url" id="adminFacebook" placeholder="https://facebook.com/votrepage" value="" style="width:100%;max-width:340px;padding:8px 12px;background:rgba(24,119,242,0.05);border:1px solid rgba(24,119,242,0.2);border-radius:7px;color:var(--white);font-family:'Rajdhani',sans-serif;font-size:14px" onchange="saveFacebookLink()">
+      </div>
+      <div style="font-size:12px;color:rgba(255,255,255,0.3)">Lien affiché sur le site pour que les clients vous contactent</div>
+    </div>
+    <div class="admin-grid">
+      <div class="admin-stat"><div class="si">👥</div><div class="sv" id="totalClients">0</div><div class="sl">CLIENTS</div></div>
+      <div class="admin-stat"><div class="si">✅</div><div class="sv" id="paidCount">0</div><div class="sl">PAYÉES</div></div>
+      <div class="admin-stat"><div class="si">⏳</div><div class="sv" id="pendingCount">0</div><div class="sl">EN ATTENTE</div></div>
+      <div class="admin-stat"><div class="si">💰</div><div class="sv" id="totalAmount">0</div><div class="sl">TOTAL INVESTI</div></div>
+    </div>
+    <div class="as-title"><i class="fas fa-users"></i> CLIENTS ENREGISTRÉS</div>
+    <div class="clients-list" id="clientsList">
+      <div style="color:rgba(255,255,255,0.2);text-align:center;padding:50px;grid-column:1/-1;font-family:'Orbitron',sans-serif;font-size:11px;letter-spacing:2px"><i class="fas fa-inbox" style="font-size:40px;margin-bottom:14px;display:block;color:rgba(0,212,255,0.18)"></i>AUCUN CLIENT ENREGISTRÉ</div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL LOGIN CLIENT -->
+<div class="modal-overlay" id="loginModal">
+  <div class="modal-box" style="max-width:440px">
+    <button class="modal-close" onclick="closeModal('loginModal')">✕</button>
+    <div class="modal-title">CONNEXION CLIENT</div>
+    <p class="modal-sub">ACCÉDEZ À VOTRE ESPACE INVESTISSEUR</p>
+    <div class="form-group"><label>EMAIL OU TÉLÉPHONE</label><input type="text" placeholder="votre@email.com"></div>
+    <div class="form-group pin-group"><label>CODE PIN (4 CHIFFRES) <span style="color:var(--gold)">*OBLIGATOIRE</span></label><input class="pin-input" type="password" maxlength="4" placeholder="••••"></div>
+    <button class="btn-submit" onclick="closeModal('loginModal')">SE CONNECTER</button>
+    <p style="text-align:center;margin-top:12px;font-size:12px;color:rgba(255,255,255,0.3)">Pas de compte? <a href="#" style="color:var(--cyan)" onclick="closeModal('loginModal');openModal('registerModal')">S'inscrire</a></p>
+    <div style="border-top:1px solid rgba(255,255,255,0.05);margin-top:16px;padding-top:14px">
+      <button style="width:100%;padding:9px;background:transparent;border:1px solid rgba(0,212,255,0.18);color:var(--cyan);border-radius:6px;cursor:pointer;font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px" onclick="closeModal('loginModal');openModal('adminLoginModal')"><i class="fas fa-shield-alt"></i> ACCÈS ADMINISTRATEUR</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL ADMIN LOGIN -->
+<div class="modal-overlay" id="adminLoginModal">
+  <div class="modal-box" style="max-width:420px">
+    <button class="modal-close" onclick="closeModal('adminLoginModal')">✕</button>
+    <div class="modal-title">ACCÈS <span style="background:var(--g-gold);-webkit-background-clip:text;-webkit-text-fill-color:transparent">ADMIN</span></div>
+    <p class="modal-sub">ZONE RÉSERVÉE — GESTION</p>
+    <div class="form-group"><label>IDENTIFIANT</label><input type="text" id="adminUser" placeholder="Votre identifiant"></div>
+    <div class="form-group"><label>MOT DE PASSE</label><input type="password" id="adminPass" placeholder="••••••••"></div>
+    <div id="adminLoginErr" style="display:none;color:var(--red);font-size:10px;margin-bottom:10px;padding:9px;background:rgba(255,23,68,0.07);border-radius:6px;border:1px solid rgba(255,23,68,0.18);font-family:'Orbitron',sans-serif;letter-spacing:1px"><i class="fas fa-exclamation-triangle"></i> IDENTIFIANTS INCORRECTS</div>
+    <button class="btn-submit" onclick="adminLogin()"><i class="fas fa-lock" style="margin-right:8px"></i>ACCÉDER</button>
+  </div>
+</div>
+
+<!-- MODAL REGISTER -->
+<div class="modal-overlay" id="registerModal">
+  <div class="modal-box" style="max-width:600px">
+    <button class="modal-close" onclick="closeModal('registerModal')">✕</button>
+    <div id="registerFormSection">
+      <div class="modal-title">CRÉER MON <span style="background:var(--g-neon);-webkit-background-clip:text;-webkit-text-fill-color:transparent">COMPTE</span></div>
+      <p class="modal-sub">REJOINDRE GLOBAL INVESTISSEMENT — TOUS CHAMPS OBLIGATOIRES</p>
+      <div class="form-row">
+        <div class="form-group"><label>NOM *</label><input type="text" id="reg_nom" placeholder="DUPONT"></div>
+        <div class="form-group"><label>PRÉNOM *</label><input type="text" id="reg_prenom" placeholder="Jean"></div>
+      </div>
+      <div class="form-row">
+        <div class="form-group"><label>PAYS *</label><select id="reg_pays" onchange="onCountryChange()"><option value="">Sélectionner...</option></select></div>
+        <div class="form-group"><label>PROFESSION *</label><input type="text" id="reg_profession" placeholder="Ex: Commerçant, Enseignant..."></div>
+      </div>
+      <!-- PHONE WITH PREFIX -->
+      <div class="form-group">
+        <label>NUMÉRO DE TÉLÉPHONE * <span style="color:rgba(255,255,255,0.3);font-size:8px">(SÉLECTIONNER D'ABORD VOTRE PAYS)</span></label>
+        <div class="phone-row">
+          <select class="phone-prefix-sel" id="phonePrefix" onchange="updatePhoneMask()"><option value="">Préfixe</option></select>
+          <input class="phone-input-field" type="number" id="reg_phone" placeholder="Saisir le numéro..." oninput="validatePhone(this)" min="0" step="1">
+        </div>
+        <div class="phone-hint" id="phoneHint"></div>
+      </div>
+      <!-- AMOUNT + CURRENCY -->
+      <div class="form-row">
+        <div class="form-group">
+          <label>MONTANT À INVESTIR *</label>
+          <div class="amount-row">
+            <input class="amount-input" type="number" id="reg_montant" placeholder="Montant" min="0">
+            <select class="devise-select" id="reg_devise">
+              <option value="FCFA">FCFA</option><option value="USD">$ USD</option><option value="EUR">€ EUR</option><option value="GBP">£ GBP</option><option value="NGN">₦ NGN</option><option value="GHS">₵ GHS</option><option value="KES">KES</option><option value="ZAR">ZAR</option><option value="MAD">MAD</option><option value="CAD">CAD</option><option value="CHF">CHF</option><option value="AED">AED</option><option value="SAR">SAR</option><option value="BRL">BRL</option><option value="CNY">¥ CNY</option><option value="INR">₹ INR</option><option value="BTC">₿ BTC</option><option value="USDT">USDT</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <!-- PAYMENT METHOD -->
+      <div class="form-group">
+        <label>MOYEN DE PAIEMENT * <span id="payCountryHint" style="color:rgba(0,212,255,0.5);font-size:8px"></span></label>
+        <div class="payment-methods-grid" id="paymentGrid">
+          <div><input type="radio" name="payment" id="pm1" class="pm-option" value="Mobile Money"><label for="pm1" class="pm-label"><span class="pm-icon">📱</span><span class="pm-name">MOBILE MONEY</span></label></div>
+          <div><input type="radio" name="payment" id="pm2" class="pm-option" value="Orange Money"><label for="pm2" class="pm-label"><span class="pm-icon">🟠</span><span class="pm-name">ORANGE MONEY</span></label></div>
+          <div><input type="radio" name="payment" id="pm3" class="pm-option" value="MTN MoMo"><label for="pm3" class="pm-label"><span class="pm-icon">💛</span><span class="pm-name">MTN MOMO</span></label></div>
+          <div><input type="radio" name="payment" id="pm4" class="pm-option" value="Virement Bancaire"><label for="pm4" class="pm-label"><span class="pm-icon">🏦</span><span class="pm-name">BANQUE</span></label></div>
+          <div><input type="radio" name="payment" id="pm5" class="pm-option" value="Crypto (USDT/BTC)"><label for="pm5" class="pm-label"><span class="pm-icon">₿</span><span class="pm-name">CRYPTO</span></label></div>
+          <div><input type="radio" name="payment" id="pm6" class="pm-option" value="Western Union"><label for="pm6" class="pm-label"><span class="pm-icon">💸</span><span class="pm-name">WESTERN UNION</span></label></div>
+        </div>
+      </div>
+      <button class="btn-submit" onclick="submitRegistration()"><i class="fas fa-paper-plane" style="margin-right:8px"></i>ENREGISTRER & ENVOYER</button>
+    </div>
+    <div class="success-msg" id="successMsg">
+      <i class="fas fa-check-circle"></i>
+      <h3>INSCRIPTION RÉUSSIE !</h3>
+      <p>Votre dossier a été transmis à l'administration et envoyé sur WhatsApp. Vous serez contacté dans les 24h.</p>
+      <div class="wa-sent-note"><i class="fab fa-whatsapp" style="font-size:18px"></i>Formulaire envoyé sur WhatsApp admin</div>
+      <button class="btn-submit" style="margin-top:18px" onclick="closeModal('registerModal')">FERMER</button>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL INVOICE ADMIN -->
+<div class="modal-overlay" id="invoicePrintModal">
+  <div class="modal-box" style="max-width:820px">
+    <button class="modal-close" onclick="closeModal('invoicePrintModal')">✕</button>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:0" id="invGrid">
+      <div style="padding:16px 16px 16px 0;border-right:1px solid rgba(0,212,255,.1)">
+        <div style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2px;color:var(--cyan);margin-bottom:12px"><i class="fas fa-edit" style="margin-right:6px"></i>ÉDITER LA FACTURE</div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">NOM COMPLET</label><input type="text" id="inv_nom" placeholder="Prénom Nom" oninput="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">EMAIL</label><input type="email" id="inv_email" placeholder="email@client.com" oninput="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">TÉLÉPHONE</label><input type="tel" id="inv_tel" placeholder="+237..." oninput="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">PAYS</label><input type="text" id="inv_pays" placeholder="Cameroun" oninput="liveInv()"></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">MONTANT INVESTI</label><input type="number" id="inv_montant" placeholder="0" oninput="liveInv()"></div>
+          <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">DEVISE</label><select id="inv_devise" onchange="liveInv()"><option>FCFA</option><option>USD</option><option>EUR</option><option>GBP</option><option>CHF</option><option>CAD</option><option>NGN</option><option>GHS</option><option>ZAR</option><option>MAD</option><option>USDT</option></select></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">TAUX DE RENDEMENT</label><input type="text" id="inv_taux" placeholder="Ex: 15%" oninput="liveInv()"></div>
+          <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">DURÉE (MOIS)</label><input type="number" id="inv_duree" placeholder="Ex: 3" min="1" oninput="liveInv()"></div>
+        </div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+          <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">MONTANT À GAGNER</label><input type="text" id="inv_gain" placeholder="Calculé auto" readonly style="background:rgba(0,255,136,0.05);border-color:rgba(0,255,136,0.2);color:var(--green);font-weight:700"></div>
+          <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">PLAN</label><select id="inv_plan" onchange="liveInv()"><option value="BRONZE">BRONZE</option><option value="SILVER">SILVER</option><option value="GOLD" selected>GOLD</option><option value="PLATINUM">PLATINUM</option><option value="DIAMANT">DIAMANT</option></select></div>
+        </div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">MODE PAIEMENT</label><input type="text" id="inv_paymode" placeholder="MTN MoMo..." oninput="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">DESCRIPTION</label><input type="text" id="inv_desc" placeholder="Plan GOLD" oninput="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">DATE INVESTISSEMENT</label><input type="date" id="inv_date" onchange="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">DATE ÉCHÉANCE</label><input type="date" id="inv_echeance" onchange="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:8px"><label style="font-size:8px">NOTE / OBSERVATION</label><input type="text" id="inv_note" placeholder="Observation..." oninput="liveInv()"></div>
+        <div class="form-group" style="margin-bottom:12px"><label style="font-size:8px">STATUT</label><select id="inv_status" onchange="liveInv()"><option value="pending">⏳ EN ATTENTE</option><option value="paid">✅ PAYÉ</option><option value="unpaid">❌ NON PAYÉ</option></select></div>
+        <button id="saveInvBtn" onclick="saveInv()" style="width:100%;padding:10px;background:var(--g-neon);color:var(--deep);border:none;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;letter-spacing:1.5px;cursor:pointer"><i class="fas fa-save" style="margin-right:6px"></i>ENREGISTRER</button>
+      </div>
+      <div style="padding:16px 0 16px 16px">
+        <div style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:2px;color:var(--gold);margin-bottom:12px"><i class="fas fa-file-invoice" style="margin-right:6px"></i>APERÇU EN DIRECT</div>
+        <div id="invoicePrintContent"></div>
+      </div>
+    </div>
+    <div style="display:flex;gap:10px;margin-top:12px;flex-wrap:wrap;padding-top:12px;border-top:1px solid rgba(0,212,255,.1)">
+      <button class="btn-print" onclick="window.print()"><i class="fas fa-print" style="margin-right:7px"></i>Imprimer</button>
+      <button class="wa-btn" onclick="sendInvoiceWA()"><i class="fab fa-whatsapp"></i>Envoyer WhatsApp</button>
+      <button style="padding:10px 22px;background:transparent;border:1px solid rgba(255,255,255,.12);color:white;border-radius:7px;cursor:pointer;font-family:'Rajdhani',sans-serif;font-size:13px" onclick="closeModal('invoicePrintModal')">Fermer</button>
+    </div>
+  </div>
+</div>
+
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+<script>
+// ============================================================
+// PHONE DATA
+// ============================================================
+const PHONE_DATA={cm:{prefix:'+237',digits:9,ex:'600000000'},cg:{prefix:'+242',digits:9,ex:'060000000'},cd:{prefix:'+243',digits:9,ex:'810000000'},ga:{prefix:'+241',digits:7,ex:'0600000'},ci:{prefix:'+225',digits:10,ex:'0700000000'},sn:{prefix:'+221',digits:9,ex:'770000000'},ml:{prefix:'+223',digits:8,ex:'70000000'},bf:{prefix:'+226',digits:8,ex:'70000000'},bj:{prefix:'+229',digits:8,ex:'97000000'},tg:{prefix:'+228',digits:8,ex:'90000000'},ne:{prefix:'+227',digits:8,ex:'90000000'},gn:{prefix:'+224',digits:9,ex:'620000000'},ng:{prefix:'+234',digits:10,ex:'8000000000'},gh:{prefix:'+233',digits:9,ex:'200000000'},ke:{prefix:'+254',digits:9,ex:'700000000'},tz:{prefix:'+255',digits:9,ex:'750000000'},ug:{prefix:'+256',digits:9,ex:'700000000'},rw:{prefix:'+250',digits:9,ex:'780000000'},za:{prefix:'+27',digits:9,ex:'810000000'},ma:{prefix:'+212',digits:9,ex:'600000000'},dz:{prefix:'+213',digits:9,ex:'550000000'},tn:{prefix:'+216',digits:8,ex:'20000000'},eg:{prefix:'+20',digits:10,ex:'1000000000'},fr:{prefix:'+33',digits:9,ex:'600000000'},be:{prefix:'+32',digits:9,ex:'470000000'},de:{prefix:'+49',digits:10,ex:'1500000000'},es:{prefix:'+34',digits:9,ex:'600000000'},it:{prefix:'+39',digits:10,ex:'3000000000'},pt:{prefix:'+351',digits:9,ex:'910000000'},nl:{prefix:'+31',digits:9,ex:'610000000'},ch:{prefix:'+41',digits:9,ex:'790000000'},gb:{prefix:'+44',digits:10,ex:'7700000000'},lu:{prefix:'+352',digits:9,ex:'621000000'},se:{prefix:'+46',digits:9,ex:'700000000'},no:{prefix:'+47',digits:8,ex:'40000000'},dk:{prefix:'+45',digits:8,ex:'20000000'},ru:{prefix:'+7',digits:10,ex:'9000000000'},tr:{prefix:'+90',digits:10,ex:'5000000000'},ua:{prefix:'+380',digits:9,ex:'500000000'},us:{prefix:'+1',digits:10,ex:'2000000000'},ca:{prefix:'+1',digits:10,ex:'4160000000'},br:{prefix:'+55',digits:11,ex:'11900000000'},mx:{prefix:'+52',digits:10,ex:'5500000000'},ar:{prefix:'+54',digits:10,ex:'1100000000'},co:{prefix:'+57',digits:10,ex:'3100000000'},cl:{prefix:'+56',digits:9,ex:'900000000'},pe:{prefix:'+51',digits:9,ex:'900000000'},cn:{prefix:'+86',digits:11,ex:'13000000000'},jp:{prefix:'+81',digits:10,ex:'9000000000'},kr:{prefix:'+82',digits:10,ex:'1000000000'},in:{prefix:'+91',digits:10,ex:'9000000000'},id:{prefix:'+62',digits:10,ex:'8100000000'},my:{prefix:'+60',digits:9,ex:'100000000'},ph:{prefix:'+63',digits:10,ex:'9000000000'},sg:{prefix:'+65',digits:8,ex:'80000000'},th:{prefix:'+66',digits:9,ex:'810000000'},vn:{prefix:'+84',digits:9,ex:'900000000'},sa:{prefix:'+966',digits:9,ex:'500000000'},ae:{prefix:'+971',digits:9,ex:'500000000'},qa:{prefix:'+974',digits:8,ex:'30000000'},au:{prefix:'+61',digits:9,ex:'400000000'},nz:{prefix:'+64',digits:9,ex:'210000000'},ht:{prefix:'+509',digits:8,ex:'36000000'}};
+
+// PAYMENT METHODS BY COUNTRY
+const PAYMENT_BY_COUNTRY={cm:['MTN Mobile Money','Orange Money','Express Union','CCA Bank','Virement Bancaire','Western Union','MoneyGram','Crypto (USDT/BTC)'],cg:['MTN Mobile Money','Airtel Money','BGFI Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],cd:['M-Pesa','Airtel Money','Orange Money','Vodacom Cash','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ci:['Orange Money','MTN MoMo','Wave','Moov Money','SGBCI','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],sn:['Wave','Orange Money','Free Money','Ecobank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ml:['Orange Money','Malitel MoMo','Moov Money','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],bf:['Orange Money','Moov Money','Coris Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],bj:['MTN Mobile Money','Moov Money','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],tg:['Flooz (Moov)','T-Money','Ecobank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ne:['Airtel Money','Orange Money','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ga:['Airtel Money','Moov Money','BGFI Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],gn:['Orange Money','MTN MoMo','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ng:['MTN MoMo','Airtel Money','Opay','Palmpay','Flutterwave','GTBank','Zenith Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],gh:['MTN Mobile Money','AirtelTigo Money','Vodafone Cash','GCB Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ke:['M-Pesa','Airtel Money','T-Kash','Equity Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],tz:['M-Pesa','Airtel Money','Tigo Pesa','CRDB Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],ug:['MTN Mobile Money','Airtel Money','Centenary Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],rw:['MTN MoMo','Airtel Money','BK Bank','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],za:['EFT Virement','Capitec Pay','FNB Pay','Standard Bank','ABSA','SnapScan','Western Union','Crypto (USDT/BTC)'],ma:['CIH Bank','Banque Populaire','Attijariwafa','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],dz:['CCP Algérie Poste','BNA','BaridiMob','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],tn:['STB Bank','BNA Tunisie','Carte Bancaire','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],eg:['Fawry','Vodafone Cash','CIB Egypt','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],fr:['Virement Bancaire (SEPA)','Carte Bancaire','PayPal','Wise','Revolut','Lydia','Crypto (USDT/BTC)','Western Union'],be:['Virement Bancaire (SEPA)','Carte Bancaire','PayPal','Bancontact','Belfius','Crypto (USDT/BTC)'],de:['Virement Bancaire (SEPA)','SOFORT','Klarna','PayPal','Carte Bancaire','Crypto (USDT/BTC)'],es:['Virement Bancaire (SEPA)','Bizum','Carte Bancaire','PayPal','Crypto (USDT/BTC)'],it:['Virement Bancaire (SEPA)','Satispay','PayPal','Crypto (USDT/BTC)'],pt:['Virement Bancaire (SEPA)','MB Way','PayPal','Crypto (USDT/BTC)'],nl:['iDEAL','Virement Bancaire (SEPA)','PayPal','Crypto (USDT/BTC)'],ch:['TWINT','PostFinance','Virement Bancaire','Crypto (USDT/BTC)'],gb:['Faster Payments','Bank Transfer','PayPal','Wise','Revolut','Crypto (USDT/BTC)','Western Union'],us:['Bank Wire','Zelle','Venmo','CashApp','PayPal','ACH Transfer','Crypto (USDT/BTC)','Western Union'],ca:['Interac e-Transfer','Bank Wire','PayPal','Wise','Crypto (USDT/BTC)','Western Union'],br:['PIX','TED/DOC','PayPal','Nubank','Mercado Pago','Crypto (USDT/BTC)'],mx:['SPEI','OXXO Pay','PayPal','Mercado Pago','Crypto (USDT/BTC)'],ar:['Transferencia Bancaria','Mercado Pago','Crypto (USDT/BTC)'],cn:['WeChat Pay','Alipay','UnionPay','Bank Transfer'],jp:['Bank Transfer','PayPay','LINE Pay','Crypto (USDT/BTC)'],in:['UPI','Paytm','PhonePe','Google Pay','IMPS/NEFT','Crypto (USDT/BTC)'],au:['BPAY','PayID','Carte Bancaire','PayPal','Crypto (USDT/BTC)'],sa:['SADAD','Mada','STC Pay','Bank Transfer','Crypto (USDT/BTC)'],ae:['Bank Transfer','Emirates NBD','FAB','PayPal','Crypto (USDT/BTC)'],ht:['MonCash (Digicel)','Natcom Mobile Money','Western Union','MoneyGram','Crypto (USDT/BTC)']};
+const PAYMENT_BY_TYPE={fcfa:['MTN Mobile Money','Orange Money','Wave','Moov Money','Virement Bancaire','Western Union','Crypto (USDT/BTC)'],usd:['Virement Bancaire','Crypto (USDT/BTC)','Western Union','PayPal','MoneyGram'],eur:['Virement Bancaire (SEPA)','Carte Bancaire','PayPal','Wise','Crypto (USDT/BTC)'],gbp:['Bank Transfer','PayPal','Wise','Crypto (USDT/BTC)'],chf:['TWINT','Virement Bancaire','Crypto (USDT/BTC)']};
+const PM_ICONS={'Mobile Money':'📱','Orange Money':'🟠','MTN MoMo':'💛','MTN Mobile Money':'💛','Moov Money':'🔵','Wave':'🌊','Virement Bancaire':'🏦','Virement Bancaire (SEPA)':'🏦','Bank Wire':'🏦','Bank Transfer':'🏦','Crypto (USDT/BTC)':'₿','Western Union':'💸','PayPal':'🅿','MoneyGram':'💳','Revolut':'🔮','Wise':'🦢','M-Pesa':'📲','Airtel Money':'🔴','Express Union':'💼','Flooz (Moov)':'🔵','T-Money':'💚','Fawry':'💳','Vodafone Cash':'🔴','EFT Virement':'🏦','BaridiMob':'📱','iDEAL':'🇳🇱','TWINT':'🇨🇭','Zelle':'💙','Venmo':'💜','CashApp':'💚','PIX':'🇧🇷','SPEI':'🇲🇽','UPI':'🇮🇳','Paytm':'🇮🇳','WeChat Pay':'🟢','Alipay':'🔵','SADAD':'🇸🇦','Mada':'💳','STC Pay':'🟣','MonCash (Digicel)':'📱','Faster Payments':'⚡','Klarna':'💗','Bizum':'🇪🇸','MB Way':'🇵🇹','Bancontact':'🇧🇪','Carte Bancaire':'💳','SOFORT':'💳','PayPay':'🇯🇵','Opay':'🟠','Palmpay':'🟤','Flutterwave':'🌊','PostFinance':'🇨🇭','Monzo':'💙','Satispay':'🇮🇹','ACH Transfer':'🏦','Interac e-Transfer':'🇨🇦','BPAY':'🇦🇺','PayID':'🇦🇺','Nubank':'💜','Mercado Pago':'💙','PhonePe':'🟣','Google Pay':'🔵','IMPS/NEFT':'🇮🇳','Tigo Pesa':'🔵','AirtelTigo Money':'🔴'};
+function getPayMethods(code,type){return PAYMENT_BY_COUNTRY[code]||(PAYMENT_BY_TYPE[type]||PAYMENT_BY_TYPE['usd']);}
+
+// COUNTRIES
+const ALL_COUNTRIES=[
+  {code:'cg',name:'Congo (Brazzaville)',flag:'🇨🇬',currency:'FCFA',type:'fcfa'},{code:'cd',name:'Congo (RDC)',flag:'🇨🇩',currency:'CDF',type:'usd'},{code:'cm',name:'Cameroun',flag:'🇨🇲',currency:'FCFA',type:'fcfa'},{code:'ga',name:'Gabon',flag:'🇬🇦',currency:'FCFA',type:'fcfa'},{code:'cf',name:'Centrafrique',flag:'🇨🇫',currency:'FCFA',type:'fcfa'},{code:'td',name:'Tchad',flag:'🇹🇩',currency:'FCFA',type:'fcfa'},{code:'gq',name:'Guinée Équatoriale',flag:'🇬🇶',currency:'FCFA',type:'fcfa'},{code:'ci',name:"Côte d'Ivoire",flag:'🇨🇮',currency:'FCFA',type:'fcfa'},{code:'sn',name:'Sénégal',flag:'🇸🇳',currency:'FCFA',type:'fcfa'},{code:'ml',name:'Mali',flag:'🇲🇱',currency:'FCFA',type:'fcfa'},{code:'bf',name:'Burkina Faso',flag:'🇧🇫',currency:'FCFA',type:'fcfa'},{code:'bj',name:'Bénin',flag:'🇧🇯',currency:'FCFA',type:'fcfa'},{code:'tg',name:'Togo',flag:'🇹🇬',currency:'FCFA',type:'fcfa'},{code:'ne',name:'Niger',flag:'🇳🇪',currency:'FCFA',type:'fcfa'},{code:'gn',name:'Guinée',flag:'🇬🇳',currency:'GNF',type:'usd'},{code:'gw',name:'Guinée-Bissau',flag:'🇬🇼',currency:'FCFA',type:'fcfa'},{code:'ng',name:'Nigeria',flag:'🇳🇬',currency:'NGN',type:'usd'},{code:'gh',name:'Ghana',flag:'🇬🇭',currency:'GHS',type:'usd'},{code:'sl',name:'Sierra Leone',flag:'🇸🇱',currency:'SLL',type:'usd'},{code:'lr',name:'Liberia',flag:'🇱🇷',currency:'LRD',type:'usd'},{code:'gm',name:'Gambie',flag:'🇬🇲',currency:'GMD',type:'usd'},{code:'cv',name:'Cap-Vert',flag:'🇨🇻',currency:'CVE',type:'usd'},{code:'mr',name:'Mauritanie',flag:'🇲🇷',currency:'MRU',type:'usd'},{code:'ke',name:'Kenya',flag:'🇰🇪',currency:'KES',type:'usd'},{code:'tz',name:'Tanzanie',flag:'🇹🇿',currency:'TZS',type:'usd'},{code:'ug',name:'Ouganda',flag:'🇺🇬',currency:'UGX',type:'usd'},{code:'rw',name:'Rwanda',flag:'🇷🇼',currency:'RWF',type:'usd'},{code:'bi',name:'Burundi',flag:'🇧🇮',currency:'BIF',type:'usd'},{code:'et',name:'Éthiopie',flag:'🇪🇹',currency:'ETB',type:'usd'},{code:'so',name:'Somalie',flag:'🇸🇴',currency:'SOS',type:'usd'},{code:'dj',name:'Djibouti',flag:'🇩🇯',currency:'DJF',type:'usd'},{code:'sd',name:'Soudan',flag:'🇸🇩',currency:'SDG',type:'usd'},{code:'ss',name:'Soudan du Sud',flag:'🇸🇸',currency:'SSP',type:'usd'},{code:'mg',name:'Madagascar',flag:'🇲🇬',currency:'MGA',type:'usd'},{code:'km',name:'Comores',flag:'🇰🇲',currency:'KMF',type:'usd'},{code:'za',name:'Afrique du Sud',flag:'🇿🇦',currency:'ZAR',type:'usd'},{code:'zw',name:'Zimbabwe',flag:'🇿🇼',currency:'USD',type:'usd'},{code:'zm',name:'Zambie',flag:'🇿🇲',currency:'ZMW',type:'usd'},{code:'mz',name:'Mozambique',flag:'🇲🇿',currency:'MZN',type:'usd'},{code:'bw',name:'Botswana',flag:'🇧🇼',currency:'BWP',type:'usd'},{code:'na',name:'Namibie',flag:'🇳🇦',currency:'NAD',type:'usd'},{code:'ao',name:'Angola',flag:'🇦🇴',currency:'AOA',type:'usd'},{code:'mw',name:'Malawi',flag:'🇲🇼',currency:'MWK',type:'usd'},{code:'ma',name:'Maroc',flag:'🇲🇦',currency:'MAD',type:'usd'},{code:'dz',name:'Algérie',flag:'🇩🇿',currency:'DZD',type:'usd'},{code:'tn',name:'Tunisie',flag:'🇹🇳',currency:'TND',type:'usd'},{code:'eg',name:'Égypte',flag:'🇪🇬',currency:'EGP',type:'usd'},{code:'ly',name:'Libye',flag:'🇱🇾',currency:'LYD',type:'usd'},{code:'fr',name:'France',flag:'🇫🇷',currency:'EUR',type:'eur'},{code:'be',name:'Belgique',flag:'🇧🇪',currency:'EUR',type:'eur'},{code:'de',name:'Allemagne',flag:'🇩🇪',currency:'EUR',type:'eur'},{code:'es',name:'Espagne',flag:'🇪🇸',currency:'EUR',type:'eur'},{code:'it',name:'Italie',flag:'🇮🇹',currency:'EUR',type:'eur'},{code:'pt',name:'Portugal',flag:'🇵🇹',currency:'EUR',type:'eur'},{code:'nl',name:'Pays-Bas',flag:'🇳🇱',currency:'EUR',type:'eur'},{code:'ch',name:'Suisse',flag:'🇨🇭',currency:'CHF',type:'chf'},{code:'gb',name:'Royaume-Uni',flag:'🇬🇧',currency:'GBP',type:'gbp'},{code:'lu',name:'Luxembourg',flag:'🇱🇺',currency:'EUR',type:'eur'},{code:'at',name:'Autriche',flag:'🇦🇹',currency:'EUR',type:'eur'},{code:'se',name:'Suède',flag:'🇸🇪',currency:'SEK',type:'usd'},{code:'no',name:'Norvège',flag:'🇳🇴',currency:'NOK',type:'usd'},{code:'dk',name:'Danemark',flag:'🇩🇰',currency:'DKK',type:'usd'},{code:'fi',name:'Finlande',flag:'🇫🇮',currency:'EUR',type:'eur'},{code:'pl',name:'Pologne',flag:'🇵🇱',currency:'PLN',type:'usd'},{code:'ro',name:'Roumanie',flag:'🇷🇴',currency:'RON',type:'usd'},{code:'cz',name:'Tchéquie',flag:'🇨🇿',currency:'CZK',type:'usd'},{code:'hu',name:'Hongrie',flag:'🇭🇺',currency:'HUF',type:'usd'},{code:'gr',name:'Grèce',flag:'🇬🇷',currency:'EUR',type:'eur'},{code:'ru',name:'Russie',flag:'🇷🇺',currency:'RUB',type:'usd'},{code:'tr',name:'Turquie',flag:'🇹🇷',currency:'TRY',type:'usd'},{code:'ua',name:'Ukraine',flag:'🇺🇦',currency:'UAH',type:'usd'},{code:'us',name:'États-Unis',flag:'🇺🇸',currency:'USD',type:'usd'},{code:'ca',name:'Canada',flag:'🇨🇦',currency:'CAD',type:'usd'},{code:'mx',name:'Mexique',flag:'🇲🇽',currency:'MXN',type:'usd'},{code:'br',name:'Brésil',flag:'🇧🇷',currency:'BRL',type:'usd'},{code:'ar',name:'Argentine',flag:'🇦🇷',currency:'ARS',type:'usd'},{code:'co',name:'Colombie',flag:'🇨🇴',currency:'COP',type:'usd'},{code:'cl',name:'Chili',flag:'🇨🇱',currency:'CLP',type:'usd'},{code:'pe',name:'Pérou',flag:'🇵🇪',currency:'PEN',type:'usd'},{code:'ve',name:'Venezuela',flag:'🇻🇪',currency:'VES',type:'usd'},{code:'ec',name:'Équateur',flag:'🇪🇨',currency:'USD',type:'usd'},{code:'ht',name:'Haïti',flag:'🇭🇹',currency:'HTG',type:'usd'},{code:'cu',name:'Cuba',flag:'🇨🇺',currency:'CUP',type:'usd'},{code:'jm',name:'Jamaïque',flag:'🇯🇲',currency:'JMD',type:'usd'},{code:'cn',name:'Chine',flag:'🇨🇳',currency:'CNY',type:'usd'},{code:'jp',name:'Japon',flag:'🇯🇵',currency:'JPY',type:'usd'},{code:'kr',name:'Corée du Sud',flag:'🇰🇷',currency:'KRW',type:'usd'},{code:'in',name:'Inde',flag:'🇮🇳',currency:'INR',type:'usd'},{code:'id',name:'Indonésie',flag:'🇮🇩',currency:'IDR',type:'usd'},{code:'my',name:'Malaisie',flag:'🇲🇾',currency:'MYR',type:'usd'},{code:'ph',name:'Philippines',flag:'🇵🇭',currency:'PHP',type:'usd'},{code:'sg',name:'Singapour',flag:'🇸🇬',currency:'SGD',type:'usd'},{code:'th',name:'Thaïlande',flag:'🇹🇭',currency:'THB',type:'usd'},{code:'vn',name:'Vietnam',flag:'🇻🇳',currency:'VND',type:'usd'},{code:'pk',name:'Pakistan',flag:'🇵🇰',currency:'PKR',type:'usd'},{code:'bd',name:'Bangladesh',flag:'🇧🇩',currency:'BDT',type:'usd'},{code:'sa',name:'Arabie Saoudite',flag:'🇸🇦',currency:'SAR',type:'usd'},{code:'ae',name:'Émirats Arabes Unis',flag:'🇦🇪',currency:'AED',type:'usd'},{code:'qa',name:'Qatar',flag:'🇶🇦',currency:'QAR',type:'usd'},{code:'kw',name:'Koweït',flag:'🇰🇼',currency:'KWD',type:'usd'},{code:'il',name:'Israël',flag:'🇮🇱',currency:'ILS',type:'usd'},{code:'ir',name:'Iran',flag:'🇮🇷',currency:'IRR',type:'usd'},{code:'iq',name:'Irak',flag:'🇮🇶',currency:'IQD',type:'usd'},{code:'lb',name:'Liban',flag:'🇱🇧',currency:'LBP',type:'usd'},{code:'au',name:'Australie',flag:'🇦🇺',currency:'AUD',type:'usd'},{code:'nz',name:'Nouvelle-Zélande',flag:'🇳🇿',currency:'NZD',type:'usd'},{code:'fj',name:'Fidji',flag:'🇫🇯',currency:'FJD',type:'usd'}
+];
+ALL_COUNTRIES.sort((a,b)=>a.name.localeCompare(b.name,'fr'));
+
+// PRICING
+function getPricing(type){
+  if(type==='fcfa')return[{t:'BRONZE',inv:'25 000',g:'50 000',r:'12%',f:['Capital garanti','Retrait mensuel','Support WhatsApp','Rapport mensuel']},{t:'SILVER',inv:'50 000',g:'115 000',r:'14%',f:['Capital garanti','Retrait bi-mensuel','Gestionnaire dédié','Rapport hebdo'],hot:true},{t:'GOLD',inv:'100 000',g:'240 000',r:'16%',f:['Capital garanti','Retrait 48h','VIP Manager','Bonus parrainage 5%']},{t:'PLATINUM',inv:'250 000',g:'620 000',r:'18%',f:['Capital garanti','Retrait 24h','VIP 24/7','Rapport quotidien']},{t:'DIAMANT',inv:'500 000',g:'1 250 000',r:'20%',f:['Capital garanti','Retrait instantané','VIP exclusif','Accès séminaires']}];
+  if(type==='eur')return[{t:'BRONZE',inv:'€100',g:'€290',r:'10%',f:['Capital garanti','Retrait mensuel','Support email','Relevé mensuel']},{t:'SILVER',inv:'€250',g:'€750',r:'14%',f:['Capital garanti','Retrait rapide','Conseiller dédié','Rapport hebdo'],hot:true},{t:'GOLD',inv:'€500',g:'€1 800',r:'16%',f:['Capital garanti','Retrait 48h','VIP Advisor','Bonus exclusif']},{t:'PLATINUM',inv:'€1 000',g:'€4 500',r:'17%',f:['Capital garanti','Retrait 24h','VIP 24/7','Rapport quotidien']},{t:'DIAMANT',inv:'€5 000',g:'€25 000',r:'19%',f:['Capital garanti','Retrait instantané','VIP exclusif','Séminaires']}];
+  if(type==='gbp')return[{t:'BRONZE',inv:'£80',g:'£240',r:'10%',f:['Guaranteed capital','Monthly withdrawal','Email support','Monthly report']},{t:'SILVER',inv:'£200',g:'£650',r:'14%',f:['Guaranteed capital','Quick withdrawal','Dedicated advisor','Weekly report'],hot:true},{t:'GOLD',inv:'£500',g:'£1 800',r:'16%',f:['Guaranteed capital','48h withdrawal','VIP Advisor','Bonus']},{t:'PLATINUM',inv:'£1 000',g:'£4 200',r:'17%',f:['Guaranteed capital','24h withdrawal','VIP Manager','Daily']},{t:'DIAMANT',inv:'£5 000',g:'£24 000',r:'19%',f:['Guaranteed capital','Instant','Exclusive VIP','Seminars']}];
+  if(type==='chf')return[{t:'BRONZE',inv:'CHF 100',g:'CHF 290',r:'10%',f:['Capital garanti','Retrait mensuel','Email','Relevé']},{t:'SILVER',inv:'CHF 250',g:'CHF 780',r:'14%',f:['Capital garanti','Retrait rapide','Conseiller dédié','Hebdo'],hot:true},{t:'GOLD',inv:'CHF 600',g:'CHF 2 100',r:'16%',f:['Capital garanti','Retrait 48h','VIP Advisor','Bonus']},{t:'PLATINUM',inv:'CHF 1 500',g:'CHF 6 500',r:'17%',f:['Capital garanti','Retrait 24h','VIP','Quotidien']},{t:'DIAMANT',inv:'CHF 5 000',g:'CHF 26 000',r:'19%',f:['Capital garanti','Instantané','VIP exclusif','Séminaires']}];
+  return[{t:'BRONZE',inv:'$70',g:'$230',r:'12%',f:['Capital garanti','Retrait mensuel','Support disponible','Rapport mensuel']},{t:'SILVER',inv:'$100',g:'$500',r:'15%',f:['Capital garanti','Retrait bi-mensuel','Gestionnaire dédié','Rapport hebdo'],hot:true},{t:'GOLD',inv:'$250',g:'$1 200',r:'17%',f:['Capital garanti','Retrait 48h','VIP Manager','Bonus parrainage']},{t:'PLATINUM',inv:'$500',g:'$2 800',r:'18%',f:['Capital garanti','Retrait 24h','VIP 24/7','Rapport quotidien']},{t:'DIAMANT',inv:'$1 000',g:'$6 000',r:'20%',f:['Capital garanti','Retrait instantané','VIP exclusif','Séminaires']}];
+}
+const TC=['cyan','green','gold','orange','purple'];
+const INVEST_STYLES=['background:rgba(0,212,255,0.07);color:var(--cyan);border:1px solid rgba(0,212,255,0.2)','background:rgba(0,255,136,0.07);color:var(--green);border:1px solid rgba(0,255,136,0.2)','background:rgba(255,184,0,0.07);color:var(--gold);border:1px solid rgba(255,184,0,0.2)','background:rgba(255,107,0,0.07);color:var(--orange);border:1px solid rgba(255,107,0,0.2)','background:rgba(123,0,255,0.07);color:var(--purple);border:1px solid rgba(123,0,255,0.2)'];
+const BTN_STYLES=['background:var(--g-neon);color:var(--deep)','background:linear-gradient(135deg,#00FF88,#00A86B);color:var(--deep)','background:var(--g-gold);color:var(--deep)','background:linear-gradient(135deg,#FF6B00,#FF4500);color:white','background:linear-gradient(135deg,#7B00FF,#FF0080);color:white'];
+
+let activeCountry='cg';
+function renderTabs(cs){document.getElementById('countryTabsWrap').innerHTML=cs.map(c=>`<button class="country-tab ${c.code===activeCountry?'active':''}" onclick="selectCountry('${c.code}',this)">${c.flag} ${c.name}</button>`).join('');}
+function selectCountry(code,btn){activeCountry=code;document.querySelectorAll('.country-tab').forEach(t=>t.classList.remove('active'));if(btn)btn.classList.add('active');renderPricing(code);}
+function renderPricing(code){
+  const c=ALL_COUNTRIES.find(x=>x.code===code);
+  const plans=getPricing(c?c.type:'usd');
+  document.getElementById('pricingContainer').innerHTML=plans.map((p,i)=>`
+    <div class="price-card ${p.hot?'featured':''}">
+      ${p.hot?'<div class="badge-hot">POPULAIRE</div>':''}
+      <div class="price-tier-label" style="color:var(--${TC[i]})">${c?c.flag+' '+c.name:'GLOBAL'}</div>
+      <div class="price-tier-name">${p.t}</div>
+      <div class="invest-box" style="${INVEST_STYLES[i]}">${p.inv}</div>
+      <div class="arrow-gain">↓</div>
+      <div class="gain-box">${p.g}</div>
+      <div class="roi-pill"><i class="fas fa-arrow-trend-up" style="margin-right:5px"></i>ROI ${p.r}/MOIS</div>
+      <ul class="price-features">${p.f.map(f=>`<li><i class="fas fa-check-circle" style="color:var(--${TC[i]})"></i>${f}</li>`).join('')}</ul>
+      <button class="btn-invest" style="${BTN_STYLES[i]}" onclick="openModal('registerModal')">INVESTIR →</button>
+    </div>`).join('');
+}
+function filterCountries(q){renderTabs(q?ALL_COUNTRIES.filter(c=>c.name.toLowerCase().includes(q.toLowerCase())):ALL_COUNTRIES);}
+renderTabs(ALL_COUNTRIES);renderPricing(activeCountry);
+
+// Populate selects
+(function(){
+  const ps=document.getElementById('reg_pays'),prs=document.getElementById('phonePrefix');
+  ALL_COUNTRIES.forEach(c=>{const o=document.createElement('option');o.value=c.code;o.textContent=c.flag+' '+c.name;ps.appendChild(o);});
+  const seen=new Set();
+  [...ALL_COUNTRIES].sort((a,b)=>a.name.localeCompare(b.name,'fr')).forEach(c=>{
+    if(PHONE_DATA[c.code]&&!seen.has(c.code)){seen.add(c.code);const o=document.createElement('option');o.value=c.code;o.textContent=c.flag+' '+PHONE_DATA[c.code].prefix;prs.appendChild(o);}
+  });
+  prs.value='cg';updatePhoneMask();
+})();
+
+function onCountryChange(){
+  const code=document.getElementById('reg_pays').value;
+  const prs=document.getElementById('phonePrefix');
+  if(code&&PHONE_DATA[code]){prs.value=code;updatePhoneMask();}
+  const c=ALL_COUNTRIES.find(x=>x.code===code);
+  const type=c?c.type:'usd';
+  const methods=getPayMethods(code,type);
+  const grid=document.getElementById('paymentGrid');
+  document.getElementById('payCountryHint').textContent=c?'('+c.flag+' '+c.name+' — '+methods.length+' méthodes)':'';
+  grid.innerHTML=methods.map((m,i)=>`<div><input type="radio" name="payment" id="pm_${i}" class="pm-option" value="${m}"><label for="pm_${i}" class="pm-label"><span class="pm-icon">${PM_ICONS[m]||'💳'}</span><span class="pm-name">${m}</span></label></div>`).join('');
+  if(c){const sel=document.getElementById('reg_devise');for(let i=0;i<sel.options.length;i++){if(sel.options[i].value===c.currency){sel.selectedIndex=i;break;}}}
+}
+function updatePhoneMask(){
+  const prs=document.getElementById('phonePrefix');
+  const opt=prs.options[prs.selectedIndex];
+  if(!opt||!opt.value)return;
+  const pd=PHONE_DATA[opt.value];if(!pd)return;
+  const inp=document.getElementById('reg_phone');
+  const hint=document.getElementById('phoneHint');
+  inp.maxLength=pd.digits;inp.placeholder='Ex: '+pd.ex;
+  hint.textContent='FORMAT : '+pd.digits+' CHIFFRES — Ex: '+pd.ex;
+  hint.style.color='rgba(0,212,255,0.5)';
+}
+function validatePhone(inp){
+  const prs=document.getElementById('phonePrefix');
+  const opt=prs.options[prs.selectedIndex];
+  const hint=document.getElementById('phoneHint');
+  if(!opt||!opt.value)return;
+  const pd=PHONE_DATA[opt.value];if(!pd)return;
+  const digits=inp.value.replace(/\D/g,'');inp.value=digits;
+  if(digits.length===pd.digits){hint.textContent='✓ NUMÉRO VALIDE';hint.style.color='var(--green)';}
+  else if(digits.length>0){hint.textContent=digits.length+'/'+pd.digits+' chiffres';hint.style.color='rgba(255,184,0,0.7)';}
+  else{hint.textContent='FORMAT : '+pd.digits+' CHIFFRES — Ex: '+pd.ex;hint.style.color='rgba(0,212,255,0.5)';}
+}
+
+// MEDIA TABS
+function switchMedia(tab,btn){
+  document.querySelectorAll('.media-zone').forEach(z=>z.classList.remove('active'));
+  document.querySelectorAll('.media-tab').forEach(b=>b.classList.remove('active'));
+  document.getElementById('zone-'+tab).classList.add('active');
+  btn.classList.add('active');
+}
+
+// ADMIN MEDIA TOGGLE
+let adminMediaMode=false;
+function toggleAdminMedia(){
+  openModal('mediaModal');
+}
+function addScreenshot(e){
+  const f=e.target.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=ev=>{
+    const grid=document.getElementById('screenshotsGrid');
+    const card=document.createElement('div');card.className='screenshot-card';
+    card.innerHTML=`<img class="screenshot-img" src="${ev.target.result}" alt="Dépôt"><div class="screenshot-info"><div class="sc-client">Client</div><div class="sc-amount">Nouveau dépôt</div><div class="sc-date">${new Date().toLocaleDateString('fr-FR')}</div></div>`;
+    const addZone=document.getElementById('addScreenshotZone');
+    grid.insertBefore(card,addZone);
+  };r.readAsDataURL(f);
+}
+function addVideo(e){alert('Vidéo reçue. Pour afficher sur le site, utilisez YouTube et ajoutez le lien dans la gestion des médias.');}
+
+// PLAY VIDEO
+function playVideo(t){const i=document.createElement('iframe');i.src='https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=1';i.width='100%';i.height='180';i.frameBorder='0';i.allow='autoplay; encrypted-media';i.allowFullscreen=true;t.innerHTML='';t.appendChild(i);}
+
+// CAMERA
+let stream=null;
+async function startCamera(){try{stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:'user'}});const v=document.getElementById('videoCapture');v.srcObject=stream;v.style.display='block';document.getElementById('btnSnap').style.display='flex';document.getElementById('btnCamera').style.display='none';document.getElementById('photoIcon').style.display='none';document.getElementById('photoText').style.display='none';}catch(e){alert('Impossible d\'accéder à la caméra. Importez une photo.');}}
+function snapPhoto(){const v=document.getElementById('videoCapture'),c=document.getElementById('photoCanvas');c.width=v.videoWidth;c.height=v.videoHeight;c.getContext('2d').drawImage(v,0,0);const p=document.getElementById('photoPreview');p.src=c.toDataURL('image/jpeg');p.style.display='block';v.style.display='none';if(stream){stream.getTracks().forEach(t=>t.stop());stream=null;}document.getElementById('btnSnap').style.display='none';}
+function handlePhotoFile(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=ev=>{const p=document.getElementById('photoPreview');p.src=ev.target.result;p.style.display='block';document.getElementById('photoIcon').style.display='none';document.getElementById('photoText').style.display='none';};r.readAsDataURL(f);}
+
+// DATA & WHATSAPP
+let clients=JSON.parse(localStorage.getItem('gi_clients')||'[]');
+const ADMIN_CREDS=[{u:'miguel',p:'miguel2008'}];
+let WA_NUMBER=localStorage.getItem('gi_wa_number')||'';
+let FB_LINK=localStorage.getItem('gi_fb_link')||'';
+function saveWaNumber(){WA_NUMBER=document.getElementById('adminWhatsApp').value.replace(/\s/g,'');localStorage.setItem('gi_wa_number',WA_NUMBER);}
+function saveFacebookLink(){FB_LINK=document.getElementById('adminFacebook').value.trim();localStorage.setItem('gi_fb_link',FB_LINK);}
+window.addEventListener('load',()=>{
+  if(WA_NUMBER)document.getElementById('adminWhatsApp').value=WA_NUMBER;
+  if(FB_LINK)document.getElementById('adminFacebook').value=FB_LINK;
+});
+
+// Send to WhatsApp
+function sendToWhatsApp(client){
+  const pm=document.querySelector('input[name="payment"]:checked');
+  const payMode=pm?pm.value:'Non précisé';
+  const msg=`🌍 *GLOBAL INVESTISSEMENT*%0A*NOUVEAU CLIENT ENREGISTRÉ*%0A%0A👤 *Nom:* ${client.nom} ${client.prenom}%0A📱 *Tél:* ${client.phone}%0A🌐 *Pays:* ${client.pays}%0A💼 *Profession:* ${client.profession||'—'}%0A💰 *Montant:* ${client.montant} ${client.devise}%0A💳 *Paiement:* ${client.payMode}%0A🗓 *Date:* ${client.date}%0A🆔 *Réf:* ${client.id}%0A%0A✅ _Formulaire envoyé depuis le site Global Investissement_`;
+  const num=(WA_NUMBER||'').replace(/\D/g,'');
+  if(!num){return;}
+  const url=`https://wa.me/${num}?text=${msg}`;
+  window.open(url,'_blank');
+}
+
+// REGISTRATION
+function submitRegistration(){
+  const flds=['reg_nom','reg_prenom','reg_phone','reg_montant','reg_pays','reg_profession'];
+  const v={};
+  for(const f of flds){const el=document.getElementById(f);if(!el.value.trim()){el.focus();alert('Veuillez remplir tous les champs obligatoires.');return;}v[f]=el.value.trim();}
+  const pmEl=document.querySelector('input[name="payment"]:checked');
+  if(!pmEl){alert('Veuillez choisir un moyen de paiement.');return;}
+  const prs=document.getElementById('phonePrefix');
+  const prefixOpt=prs.options[prs.selectedIndex];
+  const pd=prefixOpt&&PHONE_DATA[prefixOpt.value]?PHONE_DATA[prefixOpt.value]:null;
+  const digits=v.reg_phone.replace(/\D/g,'');
+  if(pd&&digits.length!==pd.digits&&!confirm(`Le numéro doit avoir ${pd.digits} chiffres. Continuer quand même ?`))return;
+  const prefix=prefixOpt&&PHONE_DATA[prefixOpt.value]?PHONE_DATA[prefixOpt.value].prefix:'';
+  const cobj=ALL_COUNTRIES.find(c=>c.code===v.reg_pays);
+  const client={id:'GI-'+Date.now(),nom:v.reg_nom,prenom:v.reg_prenom,phone:prefix+' '+v.reg_phone,email:'',montant:v.reg_montant,devise:document.getElementById('reg_devise').value,pays:cobj?cobj.flag+' '+cobj.name:v.reg_pays,profession:v.reg_profession,payMode:pmEl.value,photo:null,date:new Date().toLocaleDateString('fr-FR'),invoiceStatus:'pending'};
+  clients.push(client);localStorage.setItem('gi_clients',JSON.stringify(clients));
+  // Send WhatsApp
+  sendToWhatsApp(client);
+  document.getElementById('registerFormSection').style.display='none';
+  document.getElementById('successMsg').style.display='block';
+  updateAdminStats();renderClients();
+}
+
+// ADMIN
+function adminLogin(){
+  const u=document.getElementById('adminUser').value.trim(),p=document.getElementById('adminPass').value;
+  const errEl=document.getElementById('adminLoginErr');
+  if(ADMIN_CREDS.some(c=>c.u===u&&c.p===p)){errEl.style.display='none';closeModal('adminLoginModal');document.getElementById('mainSite').style.display='none';document.getElementById('adminPanel').style.display='block';document.querySelector('nav').style.display='none';updateAdminStats();renderClients();}
+  else errEl.style.display='block';
+}
+function adminLogout(){document.getElementById('mainSite').style.display='block';document.getElementById('adminPanel').style.display='none';document.querySelector('nav').style.display='flex';}
+function updateAdminStats(){document.getElementById('totalClients').textContent=clients.length;document.getElementById('paidCount').textContent=clients.filter(c=>c.invoiceStatus==='paid').length;document.getElementById('pendingCount').textContent=clients.filter(c=>c.invoiceStatus!=='paid').length;document.getElementById('totalAmount').textContent=clients.reduce((s,c)=>s+(parseFloat(c.montant)||0),0).toLocaleString('fr-FR');}
+function renderClients(){
+  const con=document.getElementById('clientsList');
+  if(!clients.length){con.innerHTML='<div style="color:rgba(255,255,255,0.2);text-align:center;padding:48px;grid-column:1/-1;font-family:\'Orbitron\',sans-serif;font-size:11px;letter-spacing:2px"><i class="fas fa-inbox" style="font-size:38px;margin-bottom:12px;display:block;color:rgba(0,212,255,0.15)"></i>AUCUN CLIENT</div>';return;}
+  con.innerHTML=clients.map(c=>`<div class="client-card" id="card-${c.id}">
+    <div class="cch"><div class="c-avatar">${c.photo?`<img src="${c.photo}" alt="">`:c.prenom[0]}</div><div><div class="c-name">${c.prenom} ${c.nom}</div><div class="c-email">${c.email}</div></div></div>
+    <div class="ccb">
+      <div class="cdr"><span class="lbl">N° CLIENT</span><span class="val" style="color:var(--cyan);font-family:'Orbitron',sans-serif;font-size:9px">${c.id}</span></div>
+      <div class="cdr"><span class="lbl">TÉLÉPHONE</span><span class="val">${c.phone}</span></div>
+      <div class="cdr"><span class="lbl">PAYS</span><span class="val">${c.pays}</span></div>
+      <div class="cdr"><span class="lbl">PROFESSION</span><span class="val" style="color:var(--cyan)">${c.profession||'—'}</span></div>
+      <div class="cdr"><span class="lbl">MONTANT</span><span class="val" style="color:var(--green)">${parseFloat(c.montant).toLocaleString('fr-FR')} ${c.devise||'FCFA'}</span></div>
+      <div class="cdr"><span class="lbl">PAIEMENT</span><span class="val" style="color:var(--gold)">${c.payMode||'—'}</span></div>
+      <div class="cdr"><span class="lbl">DATE</span><span class="val">${c.date}</span></div>
+    </div>
+    <div class="invoice-zone">
+      <div class="inv-title"><i class="fas fa-file-invoice"></i> FACTURE</div>
+      <div class="inv-card">
+        <div class="inv-row"><span class="lbl">REF</span><span style="font-weight:600;font-family:'Orbitron',sans-serif;font-size:9px;color:var(--cyan)">FAC-${c.id}</span></div>
+        <div class="inv-row"><span class="lbl">MONTANT</span><span style="font-weight:700;color:var(--gold)">${parseFloat(c.montant).toLocaleString('fr-FR')} ${c.devise||'FCFA'}</span></div>
+        <div class="inv-row"><span class="lbl">DATE</span><span>${c.date}</span></div>
+        <div id="status-${c.id}">${getStatusBadge(c.invoiceStatus)}</div>
+        <div class="inv-status-btns">
+          <button class="btn-paid ${c.invoiceStatus==='paid'?'active':''}" onclick="setStatus('${c.id}','paid')">✅ PAYÉ</button>
+          <button class="btn-unpaid ${c.invoiceStatus==='unpaid'?'active':''}" onclick="setStatus('${c.id}','unpaid')">❌ NON PAYÉ</button>
+          <button style="flex:1;padding:8px;border:1.5px solid rgba(255,184,0,.4);background:transparent;color:var(--gold);border-radius:6px;font-size:9px;font-weight:700;cursor:pointer;font-family:'Orbitron',sans-serif" onclick="setStatus('${c.id}','pending')">⏳ ATTENTE</button>
+        </div>
+        <button class="btn-print-invoice" onclick="printInvoice('${c.id}')"><i class="fas fa-print"></i> VOIR / IMPRIMER</button>
+        <button class="btn-print-invoice" style="background:rgba(37,211,102,0.06);border-color:rgba(37,211,102,0.2);color:var(--green);margin-top:6px" onclick="sendClientWA('${c.id}')"><i class="fab fa-whatsapp"></i> ENVOYER WHATSAPP</button>
+        <button class="btn-print-invoice" style="background:rgba(255,23,68,0.06);border-color:rgba(255,23,68,0.2);color:var(--red);margin-top:6px" onclick="deleteClient('${c.id}')"><i class="fas fa-trash-alt"></i> SUPPRIMER CE CLIENT</button>
+      </div>
+    </div>
+  </div>`).join('');
+}
+function getStatusBadge(s){if(s==='paid')return'<span class="status-badge status-paid"><i class="fas fa-check-circle"></i>PAYÉ</span>';if(s==='unpaid')return'<span class="status-badge status-unpaid"><i class="fas fa-times-circle"></i>NON PAYÉ</span>';return'<span class="status-badge status-pending"><i class="fas fa-clock"></i>EN ATTENTE</span>';}
+function setStatus(id,status){const idx=clients.findIndex(c=>c.id===id);if(idx===-1)return;clients[idx].invoiceStatus=status;localStorage.setItem('gi_clients',JSON.stringify(clients));document.getElementById('status-'+id).innerHTML=getStatusBadge(status);const card=document.getElementById('card-'+id);card.querySelectorAll('.btn-paid,.btn-unpaid').forEach(b=>b.classList.remove('active'));card.querySelector(status==='paid'?'.btn-paid':'.btn-unpaid').classList.add('active');updateAdminStats();}
+function deleteClient(id){if(!confirm('⚠ Confirmer la suppression de ce client ? Cette action est irréversible.'))return;clients=clients.filter(c=>c.id!==id);localStorage.setItem('gi_clients',JSON.stringify(clients));renderClients();updateAdminStats();}
+
+let currentInvoiceId=null;
+function printInvoice(id){
+  currentInvoiceId=id;
+  const c=clients.find(cl=>cl.id===id);if(!c)return;
+  document.getElementById('inv_nom').value=(c.prenom||'')+' '+(c.nom||'');
+  document.getElementById('inv_email').value=c.email||'';
+  document.getElementById('inv_tel').value=c.phone||'';
+  document.getElementById('inv_pays').value=c.pays||'';
+  document.getElementById('inv_montant').value=c.montant||'';
+  document.getElementById('inv_desc').value=c.invoiceDesc||('Plan investissement — '+c.pays);
+  document.getElementById('inv_note').value=c.invoiceNote||'';
+  document.getElementById('inv_paymode').value=c.payMode||'';
+  document.getElementById('inv_date').value=c.invoiceDate||new Date().toISOString().split('T')[0];
+  document.getElementById('inv_echeance').value=c.invoiceEcheance||'';
+  document.getElementById('inv_status').value=c.invoiceStatus||'pending';
+  document.getElementById('inv_taux').value=c.invoiceTaux||'15%';
+  document.getElementById('inv_duree').value=c.invoiceDuree||1;
+  const psel=document.getElementById('inv_plan');
+  const pval=c.invoicePlan||'GOLD';
+  for(let i=0;i<psel.options.length;i++){if(psel.options[i].value===pval){psel.selectedIndex=i;break;}}
+  const sel=document.getElementById('inv_devise');
+  for(let i=0;i<sel.options.length;i++){if(sel.options[i].value===(c.devise||'FCFA')){sel.selectedIndex=i;break;}}
+  renderInvPreview(c);
+  openModal('invoicePrintModal');
+}
+function liveInv(){
+  if(!currentInvoiceId)return;
+  const c=clients.find(cl=>cl.id===currentInvoiceId);if(!c)return;
+  const fn=document.getElementById('inv_nom').value.trim().split(' ');
+  renderInvPreview({...c,
+    prenom:fn[0]||'',nom:fn.slice(1).join(' ')||'',
+    email:document.getElementById('inv_email').value,
+    phone:document.getElementById('inv_tel').value,
+    pays:document.getElementById('inv_pays').value,
+    montant:document.getElementById('inv_montant').value||c.montant,
+    devise:document.getElementById('inv_devise').value||c.devise,
+    payMode:document.getElementById('inv_paymode').value,
+    invoiceDesc:document.getElementById('inv_desc').value,
+    invoiceNote:document.getElementById('inv_note').value,
+    invoiceDate:document.getElementById('inv_date').value,
+    invoiceEcheance:document.getElementById('inv_echeance').value,
+    invoiceStatus:document.getElementById('inv_status').value,
+    invoiceTaux:document.getElementById('inv_taux').value,
+    invoiceDuree:document.getElementById('inv_duree').value,
+    invoicePlan:document.getElementById('inv_plan').value,
+  });
+}
+function saveInv(){
+  if(!currentInvoiceId)return;
+  const idx=clients.findIndex(cl=>cl.id===currentInvoiceId);if(idx===-1)return;
+  const fn=document.getElementById('inv_nom').value.trim().split(' ');
+  clients[idx].prenom=fn[0]||'';clients[idx].nom=fn.slice(1).join(' ')||'';
+  clients[idx].email=document.getElementById('inv_email').value;
+  clients[idx].phone=document.getElementById('inv_tel').value;
+  clients[idx].pays=document.getElementById('inv_pays').value;
+  clients[idx].montant=document.getElementById('inv_montant').value;
+  clients[idx].devise=document.getElementById('inv_devise').value;
+  clients[idx].payMode=document.getElementById('inv_paymode').value;
+  clients[idx].invoiceDesc=document.getElementById('inv_desc').value;
+  clients[idx].invoiceNote=document.getElementById('inv_note').value;
+  clients[idx].invoiceDate=document.getElementById('inv_date').value;
+  clients[idx].invoiceEcheance=document.getElementById('inv_echeance').value;
+  clients[idx].invoiceStatus=document.getElementById('inv_status').value;
+  clients[idx].invoiceTaux=document.getElementById('inv_taux').value;
+  clients[idx].invoiceDuree=document.getElementById('inv_duree').value;
+  clients[idx].invoicePlan=document.getElementById('inv_plan').value;
+  localStorage.setItem('gi_clients',JSON.stringify(clients));
+  renderClients();updateAdminStats();
+  const b=document.getElementById('saveInvBtn');
+  b.textContent='✅ SAUVEGARDÉ !';b.style.background='var(--g-gold)';
+  setTimeout(()=>{b.innerHTML='<i class="fas fa-save" style="margin-right:6px"></i>ENREGISTRER';b.style.background='var(--g-neon)';},2000);
+}
+function calcGain(montant,taux,duree){
+  var m=parseFloat(montant)||0;
+  var t=parseFloat((taux||'').replace('%',''))||15;
+  var dur=parseInt(duree)||1;
+  return (m*(t/100)*dur);
+}
+function renderInvPreview(c){
+  const sl=c.invoiceStatus==='paid'?'PAYÉ':c.invoiceStatus==='unpaid'?'NON PAYÉ':'EN ATTENTE';
+  const sc=c.invoiceStatus==='paid'?'stamp-paid':c.invoiceStatus==='unpaid'?'stamp-unpaid':'';
+  const logo=localStorage.getItem('gi_logo');
+  const lh=logo?'<img src="'+logo+'" style="width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #0D2E6B" alt="">':'<div style="width:44px;height:44px;border-radius:50%;background:linear-gradient(135deg,#0D2E6B,#1245A8);display:flex;align-items:center;justify-content:center;color:#FFB800;font-weight:900;font-size:13px;flex-shrink:0">GI</div>';
+  const m=parseFloat(c.montant)||0;const d=c.devise||'FCFA';
+  const taux=c.invoiceTaux||'15%';const duree=c.invoiceDuree||1;
+  const plan=c.invoicePlan||'GOLD';
+  const gain=calcGain(m,taux,duree);
+  const total=(m+gain);
+  const dd=c.invoiceDate?new Date(c.invoiceDate).toLocaleDateString('fr-FR'):(c.date||new Date().toLocaleDateString('fr-FR'));
+  const ech=c.invoiceEcheance?new Date(c.invoiceEcheance).toLocaleDateString('fr-FR'):'—';
+  const desc=c.invoiceDesc||('Plan '+plan+' — '+(c.pays||''));
+  const sc_st=c.invoiceStatus==='paid'?'background:#e8f5e9;color:#2E7D32':c.invoiceStatus==='unpaid'?'background:#ffebee;color:#c62828':'background:#fff8e1;color:#e65100';
+  // Auto-update gain field
+  const gf=document.getElementById('inv_gain');
+  if(gf)gf.value=gain.toLocaleString('fr-FR')+' '+d;
+  document.getElementById('invoicePrintContent').innerHTML=
+    '<div class="invoice-print-content" style="position:relative;font-size:11px">'
+    +(sc?'<div style="position:absolute;top:35%;right:8px;transform:rotate(-20deg);z-index:2"><span class="'+sc+'">'+sl+'</span></div>':'')
+    +'<div class="invoice-print-header"><div class="invoice-company"><div style="display:flex;align-items:center;gap:8px;margin-bottom:4px">'+lh+'<div><h2 style="font-size:13px">GLOBAL INVESTISSEMENT</h2><p style="font-size:9px;color:#888">Votre Partenaire Financier de Confiance</p></div></div></div>'
+    +'<div class="invoice-num" style="text-align:right"><h3>FACTURE</h3><p><strong>#FAC-'+c.id+'</strong></p><p style="font-size:9px;color:#999">Date: '+dd+'</p>'
+    +'<p style="margin-top:4px;padding:2px 8px;border-radius:4px;font-size:8px;font-weight:700;display:inline-block;'+sc_st+'">'+sl+'</p></div></div>'
+    +'<div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px;padding:8px;background:#f9f9f9;border-radius:6px;font-size:9px">'
+    +'<div><strong style="font-size:8px;color:#999">FACTURÉ À</strong><br><strong>'+(c.prenom||'')+' '+(c.nom||'')+'</strong><br><span style="color:#666">'+(c.email||'')+'<br>'+(c.phone||'')+'<br>'+(c.pays||'')+'</span></div>'
+    +'<div><strong style="font-size:8px;color:#999">RÉFÉRENCE</strong><br><strong>Réf. '+c.id+'</strong><br><span style="color:#666">Date: '+dd+'<br>Échéance: '+ech+'<br>Mode: '+(c.payMode||'—')+'</span></div>'
+    +'</div>'
+    +'<table class="invoice-table">'
+    +'<tr><th>Description</th><th>Détail</th><th style="text-align:right">Montant</th></tr>'
+    +'<tr><td>💰 Montant Investi</td><td>Plan '+plan+' — '+desc+'</td><td style="text-align:right;font-weight:700">'+m.toLocaleString('fr-FR')+' '+d+'</td></tr>'
+    +'<tr><td>📈 Rendement ('+taux+'/mois × '+duree+' mois)</td><td>Gain projeté</td><td style="text-align:right;color:#2E7D32;font-weight:700">+'+gain.toLocaleString('fr-FR')+' '+d+'</td></tr>'
+    +'<tr class="invoice-total-row"><td colspan="2" style="text-align:right"><strong>💎 TOTAL À RECEVOIR</strong></td><td style="text-align:right"><strong style="color:#0D2E6B;font-size:13px">'+total.toLocaleString('fr-FR')+' '+d+'</strong></td></tr>'
+    +'</table>'
+    +'<div style="margin-top:10px;padding:10px;background:linear-gradient(135deg,rgba(13,46,107,0.08),rgba(0,212,255,0.05));border:1px solid #dde8ff;border-radius:8px;display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;text-align:center">'
+    +'<div><div style="font-size:8px;color:#999;margin-bottom:2px">PLAN</div><div style="font-weight:900;color:#0D2E6B;font-size:12px">'+plan+'</div></div>'
+    +'<div><div style="font-size:8px;color:#999;margin-bottom:2px">TAUX / MOIS</div><div style="font-weight:900;color:#2E7D32;font-size:12px">'+taux+'</div></div>'
+    +'<div><div style="font-size:8px;color:#999;margin-bottom:2px">DURÉE</div><div style="font-weight:900;color:#0D2E6B;font-size:12px">'+duree+' MOIS</div></div>'
+    +'</div>'
+    +(c.invoiceNote?'<div style="margin-top:8px;padding:5px 8px;background:#fffbec;border-left:3px solid #FFB800;font-size:9px;color:#555"><strong>Note:</strong> '+c.invoiceNote+'</div>':'')
+    +'<div class="invoice-print-footer">Global Investissement © 2025 — Document officiel confidentiel.</div>'
+    +'</div>';
+}
+function sendInvoiceWA(){
+  const c=clients.find(cl=>cl.id===currentInvoiceId);if(!c)return;
+  const num=(WA_NUMBER||'').replace(/\D/g,'');if(!num){alert('Configurez le numéro WhatsApp admin dans le tableau de bord.');return;}
+  const status=c.invoiceStatus==='paid'?'✅ PAYÉ':c.invoiceStatus==='unpaid'?'❌ NON PAYÉ':'⏳ EN ATTENTE';
+  const msg=`🧾 *FACTURE GLOBAL INVESTISSEMENT*%0A%0A*#FAC-${c.id}*%0A%0A👤 *Client:* ${c.prenom} ${c.nom}%0A📱 *Tél:* ${c.phone}%0A💰 *Montant:* ${c.montant} ${c.devise}%0A💳 *Paiement:* ${c.payMode||'—'}%0A📅 *Date:* ${c.date}%0A💼 *Statut:* ${status}`;
+  window.open(`https://wa.me/${num}?text=${msg}`,'_blank');
+}
+function sendClientWA(id){
+  const c=clients.find(cl=>cl.id===id);if(!c)return;
+  const num=(WA_NUMBER||'').replace(/\D/g,'');if(!num){alert('Configurez le numéro WhatsApp admin dans le tableau de bord.');return;}
+  const status=c.invoiceStatus==='paid'?'✅ PAYÉ':c.invoiceStatus==='unpaid'?'❌ NON PAYÉ':'⏳ EN ATTENTE';
+  const msg=`👤 *CLIENT:* ${c.prenom} ${c.nom}%0A📱 *Tél:* ${c.phone}%0A🌍 *Pays:* ${c.pays}%0A💰 *Montant:* ${c.montant} ${c.devise}%0A💳 *Paiement:* ${c.payMode||'—'}%0A📅 *Date:* ${c.date}%0A💼 *Statut:* ${status}`;
+  window.open(`https://wa.me/${num}?text=${msg}`,'_blank');
+}
+
+// LOGO
+let logoDataURL=localStorage.getItem('gi_logo')||null;
+function handleLogoUpload(e){const f=e.target.files[0];if(!f)return;const r=new FileReader();r.onload=ev=>{logoDataURL=ev.target.result;localStorage.setItem('gi_logo',logoDataURL);applyLogo(logoDataURL);};r.readAsDataURL(f);}
+function applyLogo(url){['logoImgEl','adminLogoImg'].forEach(id=>{const el=document.getElementById(id);if(el){el.src=url;el.style.display='block';}});['logoText','adminLogoText'].forEach(id=>{const el=document.getElementById(id);if(el)el.style.display='none';});var nv=document.getElementById('logoNavImg');if(nv){nv.src=url;nv.style.display='inline-block';}}
+if(logoDataURL)applyLogo(logoDataURL);
+
+// MODALS
+function openModal(id){document.getElementById(id).classList.add('active');document.body.style.overflow='hidden';}
+function closeModal(id){document.getElementById(id).classList.remove('active');document.body.style.overflow='';if(id==='registerModal'){document.getElementById('registerFormSection').style.display='block';document.getElementById('successMsg').style.display='none';}}
+document.querySelectorAll('.modal-overlay').forEach(m=>m.addEventListener('click',e=>{if(e.target===m)closeModal(m.id);}));
+
+// TICKER
+const ticks=[{s:'BTC/USD',p:'$67,240',c:'+2.41%',u:true},{s:'ETH/USD',p:'$3,580',c:'+1.83%',u:true},{s:'S&P500',p:'5,204',c:'+0.94%',u:true},{s:'NASDAQ',p:'18,210',c:'-0.31%',u:false},{s:'XAU/USD',p:'$2,340',c:'+0.92%',u:true},{s:'EUR/USD',p:'1.0842',c:'+0.12%',u:true},{s:'GBP/USD',p:'1.2640',c:'-0.08%',u:false},{s:'BNB',p:'$580',c:'+3.1%',u:true},{s:'SOL',p:'$168',c:'+4.2%',u:true},{s:'USDT',p:'$1.00',c:'0.00%',u:true},{s:'OIL',p:'$82.40',c:'+1.20%',u:true},{s:'DAX',p:'18,450',c:'+0.55%',u:true}];
+const thtml=ticks.map(t=>`<span class="tick-item"><span class="tick-neutral">${t.s}</span><span class="${t.u?'tick-up':'tick-down'}">${t.p} ${t.c}</span></span>`).join('');
+const te=document.getElementById('topTicker');te.innerHTML=thtml+thtml;
+
+// COMPACT CHART
+window.addEventListener('load',()=>{
+  const ctx=document.getElementById('compactChart');if(!ctx)return;
+  const lbs=[],d=[];let b=4180000;
+  for(let i=0;i<20;i++){lbs.push('');b+=Math.random()*60000-15000;d.push(Math.round(b));}
+  new Chart(ctx,{type:'line',data:{labels:lbs,datasets:[{data:d,borderColor:'#00D4FF',backgroundColor:'rgba(0,212,255,0.05)',borderWidth:1.5,pointRadius:0,fill:true,tension:0.4}]},options:{responsive:true,maintainAspectRatio:false,plugins:{legend:{display:false}},scales:{x:{display:false},y:{display:false}}}});
+});
+
+// COUNTER
+setTimeout(()=>{document.querySelectorAll('[data-target]').forEach(el=>{const t=+el.dataset.target;let c=0;const s=t/80;const ti=setInterval(()=>{c=Math.min(c+s,t);el.textContent=c>=1000?Math.round(c).toLocaleString('fr-FR'):Math.round(c);if(c>=t)clearInterval(ti);},20);});},600);
+
+// CURSOR
+const cur=document.getElementById('cursor'),curR=document.getElementById('cursorRing');
+let mx=0,my=0,rx=0,ry=0;
+document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;cur.style.left=mx+'px';cur.style.top=my+'px';});
+setInterval(()=>{rx+=(mx-rx)*0.15;ry+=(my-ry)*0.15;curR.style.left=rx+'px';curR.style.top=ry+'px';},16);
+
+// PARTICLES
+(function(){const canvas=document.getElementById('particles'),ctx=canvas.getContext('2d');let w,h,pts=[];function resize(){w=canvas.width=window.innerWidth;h=canvas.height=window.innerHeight;}resize();window.addEventListener('resize',resize);const colors=['rgba(0,212,255,','rgba(0,255,136,','rgba(255,184,0,','rgba(123,0,255,'];for(let i=0;i<55;i++)pts.push({x:Math.random()*2000,y:Math.random()*1200,vx:(Math.random()-0.5)*0.35,vy:(Math.random()-0.5)*0.35,r:Math.random()*1.2+0.3,c:colors[Math.floor(Math.random()*colors.length)]});function draw(){ctx.clearRect(0,0,w,h);pts.forEach(p=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>w)p.vx*=-1;if(p.y<0||p.y>h)p.vy*=-1;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fillStyle=p.c+'0.45)';ctx.fill();});pts.forEach((p,i)=>pts.slice(i+1).forEach(q=>{const d=Math.hypot(p.x-q.x,p.y-q.y);if(d<100){ctx.beginPath();ctx.moveTo(p.x,p.y);ctx.lineTo(q.x,q.y);ctx.strokeStyle=p.c+(1-d/100)*0.15+')';ctx.lineWidth=0.5;ctx.stroke();}}));requestAnimationFrame(draw);}draw();})();
+
+function addVideoFromDevice(e){
+  var f=e.target.files[0];if(!f)return;
+  var url=URL.createObjectURL(f);
+  var label=f.name.replace(/\.[^.]+$/,'').replace(/[-_]/g,' ');
+  var card=document.createElement('div');card.className='video-card';
+  card.innerHTML='<div style="width:100%;height:180px;background:#050F1E;overflow:hidden"><video style="width:100%;height:100%;object-fit:cover" controls preload="metadata"><source src="'+url+'" type="'+f.type+'"></video></div><div class="video-info"><div class="vc-name">'+label+'</div><div class="vc-loc" style="color:var(--green)"><i class="fas fa-check-circle"></i> Vidéo uploadée</div><p class="vc-quote">Témoignage client</p><div class="vc-stars">★★★★★</div></div>';
+  var addZone=document.getElementById('addVideoZone');
+  document.getElementById('videoGrid').insertBefore(card,addZone);
+  e.target.value='';
+}
+
+
+// ===== MEDIA MANAGER =====
+var videoObjectURL = null;
+var captureDataURL = null;
+var adminVideos = [];
+var adminCaptures = [];
+
+try{adminCaptures=JSON.parse(localStorage.getItem('gi_admin_captures')||'[]');}catch(e){}
+
+function switchMediaTab(tab){
+  document.getElementById('mediaSecVideos').style.display = tab==='videos'?'block':'none';
+  document.getElementById('mediaSecCaptures').style.display = tab==='captures'?'block':'none';
+  var a='flex:1;padding:10px;border:none;border-radius:8px;font-family:Orbitron,sans-serif;font-size:9px;font-weight:700;letter-spacing:1.5px;cursor:pointer;';
+  document.getElementById('mediaTab1').style.cssText = a+(tab==='videos'?'background:var(--g-neon);color:var(--deep)':'background:rgba(255,255,255,.05);color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.1)');
+  document.getElementById('mediaTab2').style.cssText = a+(tab==='captures'?'background:linear-gradient(135deg,var(--green),var(--cyan));color:var(--deep)':'background:rgba(255,255,255,.05);color:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.1)');
+}
+
+function previewVid(e){
+  var f=e.target.files[0];if(!f)return;
+  if(videoObjectURL)URL.revokeObjectURL(videoObjectURL);
+  videoObjectURL=URL.createObjectURL(f);
+  var v=document.getElementById('vPreviewEl');
+  v.src=videoObjectURL;
+  document.getElementById('vFileName').textContent=f.name+' ('+Math.round(f.size/1024/1024*10)/10+' MB)';
+  document.getElementById('vPreviewWrap').style.display='block';
+  document.getElementById('vDropZone').style.borderColor='rgba(0,212,255,0.6)';
+}
+
+function addMediaVideo(){
+  var nom=document.getElementById('vNom').value.trim()||'Client';
+  var loc=document.getElementById('vLoc').value.trim()||'—';
+  var quote=document.getElementById('vQuote').value.trim()||'Excellent service !';
+  if(!videoObjectURL){alert('Veuillez dabord sélectionner une vidéo.');return;}
+  var entry={id:Date.now(),nom:nom,loc:loc,quote:quote,url:videoObjectURL};
+  adminVideos.push(entry);
+  addVideoCardToSite(entry);
+  refreshAdminVideoList();
+  document.getElementById('vNom').value='';
+  document.getElementById('vLoc').value='';
+  document.getElementById('vQuote').value='';
+  document.getElementById('vPreviewWrap').style.display='none';
+  document.getElementById('vFileInput').value='';
+  videoObjectURL=null;
+  document.getElementById('vDropZone').style.borderColor='rgba(0,212,255,0.3)';
+  alert('✅ Vidéo ajoutée au site !');
+}
+
+function addVideoCardToSite(entry){
+  var grid=document.getElementById('videoGrid');
+  var card=document.createElement('div');card.className='video-card';card.id='vcard-'+entry.id;
+  card.innerHTML='<div style="width:100%;height:180px;background:#050F1E;overflow:hidden"><video style="width:100%;height:100%;object-fit:cover" controls preload="metadata"><source src="'+entry.url+'"></video></div><div class="video-info"><div class="vc-name">'+entry.nom+'</div><div class="vc-loc" style="color:var(--cyan)">'+entry.loc+'</div><p class="vc-quote">"'+entry.quote+'"</p><div class="vc-stars">★★★★★</div></div>';
+  var addZone=document.getElementById('addVideoZone');
+  if(addZone&&addZone.parentNode===grid)grid.insertBefore(card,addZone);else grid.appendChild(card);
+}
+
+function refreshAdminVideoList(){
+  var list=document.getElementById('vListAdmin');
+  var cnt=document.getElementById('vCount');
+  if(cnt)cnt.textContent=adminVideos.length;
+  if(!list)return;
+  if(!adminVideos.length){list.innerHTML='<div style="font-size:11px;color:rgba(255,255,255,.3);padding:12px;text-align:center">Aucune vidéo ajoutée</div>';return;}
+  list.innerHTML=adminVideos.map(function(v,i){
+    return '<div style="display:flex;justify-content:space-between;align-items:center;background:rgba(0,212,255,.04);border:1px solid rgba(0,212,255,.1);border-radius:8px;padding:10px 12px">'
+      +'<div><div style="font-weight:700;font-size:12px">'+v.nom+'</div><div style="font-size:10px;color:rgba(255,255,255,.4)">'+v.loc+'</div></div>'
+      +'<button onclick="removeAdminVideo('+i+')" style="background:rgba(255,23,68,.1);border:1px solid rgba(255,23,68,.2);color:var(--red);border-radius:6px;padding:4px 10px;cursor:pointer;font-size:10px">✕ Retirer</button>'
+      +'</div>';
+  }).join('');
+}
+
+function removeAdminVideo(i){
+  var entry=adminVideos[i];
+  var card=document.getElementById('vcard-'+entry.id);
+  if(card)card.remove();
+  if(entry.url)URL.revokeObjectURL(entry.url);
+  adminVideos.splice(i,1);
+  refreshAdminVideoList();
+}
+
+function previewCap(e){
+  var f=e.target.files[0];if(!f)return;
+  var r=new FileReader();
+  r.onload=function(ev){
+    captureDataURL=ev.target.result;
+    var img=document.getElementById('capPreviewEl');
+    img.src=captureDataURL;
+    document.getElementById('capPreviewWrap').style.display='block';
+    document.getElementById('capDropZone').style.borderColor='rgba(0,255,136,0.6)';
+  };r.readAsDataURL(f);
+}
+
+function addMediaCapture(){
+  var nom=document.getElementById('capNom').value.trim()||'Client';
+  var montant=document.getElementById('capMontant').value.trim()||'—';
+  if(!captureDataURL){alert('Veuillez dabord sélectionner une image.');return;}
+  var entry={id:Date.now(),nom:nom,montant:montant,data:captureDataURL};
+  adminCaptures.push(entry);
+  try{localStorage.setItem('gi_admin_captures',JSON.stringify(adminCaptures));}catch(e){}
+  addCaptureCardToSite(entry);
+  refreshAdminCaptureList();
+  document.getElementById('capNom').value='';
+  document.getElementById('capMontant').value='';
+  document.getElementById('capPreviewWrap').style.display='none';
+  document.getElementById('capFileInput').value='';
+  captureDataURL=null;
+  document.getElementById('capDropZone').style.borderColor='rgba(0,255,136,0.3)';
+  alert('✅ Capture ajoutée au site !');
+}
+
+function addCaptureCardToSite(entry){
+  var grid=document.getElementById('screenshotsGrid');
+  var card=document.createElement('div');card.className='screenshot-card';card.id='ccard-'+entry.id;
+  card.innerHTML='<img class="screenshot-img" src="'+entry.data+'" alt="Dépôt"><div class="screenshot-info"><div class="sc-client">'+entry.nom+'</div><div class="sc-amount">'+entry.montant+'</div><div class="sc-date">'+new Date().toLocaleDateString('fr-FR')+'</div></div>';
+  var addZone=document.getElementById('addScreenshotZone');
+  if(addZone&&addZone.parentNode===grid)grid.insertBefore(card,addZone);else grid.appendChild(card);
+}
+
+function refreshAdminCaptureList(){
+  var list=document.getElementById('capListAdmin');
+  var cnt=document.getElementById('capCount');
+  if(cnt)cnt.textContent=adminCaptures.length;
+  if(!list)return;
+  if(!adminCaptures.length){list.innerHTML='<div style="font-size:11px;color:rgba(255,255,255,.3);padding:12px;text-align:center;grid-column:1/-1">Aucune capture ajoutée</div>';return;}
+  list.innerHTML=adminCaptures.map(function(c,i){
+    return '<div style="position:relative;border-radius:8px;overflow:hidden;border:1px solid rgba(0,255,136,.15)">'
+      +'<img src="'+c.data+'" style="width:100%;height:80px;object-fit:cover">'
+      +'<div style="padding:4px 6px;background:rgba(5,15,30,.9);font-size:10px">'+c.nom+'<br><span style="color:var(--green);font-size:9px">'+c.montant+'</span></div>'
+      +'<button onclick="removeAdminCapture('+i+')" style="position:absolute;top:4px;right:4px;background:rgba(255,23,68,.8);border:none;color:white;border-radius:50%;width:20px;height:20px;cursor:pointer;font-size:11px;line-height:20px;text-align:center;padding:0">✕</button>'
+      +'</div>';
+  }).join('');
+}
+
+function removeAdminCapture(i){
+  var card=document.getElementById('ccard-'+adminCaptures[i].id);
+  if(card)card.remove();
+  adminCaptures.splice(i,1);
+  try{localStorage.setItem('gi_admin_captures',JSON.stringify(adminCaptures));}catch(e){}
+  refreshAdminCaptureList();
+}
+
+// Restore captures on load
+window.addEventListener('load',function(){
+  adminCaptures.forEach(function(c){if(c.data)addCaptureCardToSite(c);});
+  refreshAdminCaptureList();
+  refreshAdminVideoList();
+});
+
+</script>
+
+<!-- MODAL MEDIA MANAGER -->
+<div class="modal-overlay" id="mediaModal">
+  <div class="modal-box" style="max-width:700px">
+    <button class="modal-close" onclick="closeModal('mediaModal')">✕</button>
+    <div class="modal-title">GESTION <span style="background:var(--g-neon);-webkit-background-clip:text;-webkit-text-fill-color:transparent">MÉDIAS</span></div>
+    <p class="modal-sub">AJOUTEZ VOS VIDÉOS DE CONFIRMATION ET CAPTURES DE DÉPÔTS</p>
+
+    <!-- TABS -->
+    <div style="display:flex;gap:10px;margin-bottom:24px">
+      <button id="mediaTab1" onclick="switchMediaTab('videos')" style="flex:1;padding:10px;background:var(--g-neon);color:var(--deep);border:none;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;letter-spacing:1.5px;cursor:pointer"><i class="fas fa-video" style="margin-right:6px"></i>VIDÉOS CLIENTS</button>
+      <button id="mediaTab2" onclick="switchMediaTab('captures')" style="flex:1;padding:10px;background:rgba(255,255,255,0.05);color:rgba(255,255,255,0.5);border:1px solid rgba(255,255,255,0.1);border-radius:8px;font-family:'Orbitron',sans-serif;font-size:9px;font-weight:700;letter-spacing:1.5px;cursor:pointer"><i class="fas fa-camera" style="margin-right:6px"></i>CAPTURES DÉPÔTS</button>
+    </div>
+
+    <!-- SECTION VIDÉOS -->
+    <div id="mediaSecVideos">
+      <div style="background:rgba(0,212,255,0.04);border:1px solid rgba(0,212,255,0.15);border-radius:12px;padding:18px;margin-bottom:16px">
+        <div style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--cyan);margin-bottom:14px"><i class="fas fa-upload" style="margin-right:6px"></i>UPLOADER UNE VIDÉO DEPUIS L'APPAREIL</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+          <div class="form-group" style="margin-bottom:0"><label style="font-size:8px">NOM DU CLIENT</label><input type="text" id="vNom" placeholder="Ex: Jean-Pierre M."></div>
+          <div class="form-group" style="margin-bottom:0"><label style="font-size:8px">PAYS / LOCALITÉ</label><input type="text" id="vLoc" placeholder="Ex: 🇨🇲 Douala, Cameroun"></div>
+        </div>
+        <div class="form-group" style="margin-bottom:12px"><label style="font-size:8px">COMMENTAIRE / TÉMOIGNAGE</label><input type="text" id="vQuote" placeholder="Ex: Excellent retour sur investissement !"></div>
+        <!-- Upload zone vidéo -->
+        <div id="vDropZone" onclick="document.getElementById('vFileInput').click()" style="border:2px dashed rgba(0,212,255,0.3);border-radius:10px;padding:28px;text-align:center;cursor:pointer;transition:all .3s;background:rgba(0,212,255,0.02)">
+          <i class="fas fa-video" style="font-size:32px;color:rgba(0,212,255,0.35);display:block;margin-bottom:10px"></i>
+          <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1.5px;color:rgba(255,255,255,0.4);margin-bottom:4px">CLIQUEZ POUR CHOISIR UNE VIDÉO</p>
+          <small style="color:rgba(0,212,255,0.4);font-size:11px">MP4, MOV, WEBM, AVI — Depuis votre appareil photo ou galerie</small>
+          <input type="file" id="vFileInput" accept="video/*" capture="environment" style="display:none" onchange="previewVid(event)">
+        </div>
+        <div id="vPreviewWrap" style="display:none;margin-top:12px;border-radius:10px;overflow:hidden;border:1px solid rgba(0,212,255,0.2)">
+          <video id="vPreviewEl" controls style="width:100%;max-height:200px;background:#000"></video>
+          <div style="padding:8px 12px;background:rgba(0,212,255,0.04);font-size:11px;color:var(--cyan)" id="vFileName"></div>
+        </div>
+        <button onclick="addMediaVideo()" style="width:100%;margin-top:12px;padding:11px;background:var(--g-neon);color:var(--deep);border:none;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer"><i class="fas fa-plus-circle" style="margin-right:7px"></i>AJOUTER CETTE VIDÉO AU SITE</button>
+      </div>
+      <!-- Liste des vidéos ajoutées -->
+      <div style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--cyan);margin-bottom:10px">VIDÉOS EN LIGNE (<span id="vCount">0</span>)</div>
+      <div id="vListAdmin" style="display:flex;flex-direction:column;gap:8px;max-height:200px;overflow-y:auto"></div>
+    </div>
+
+    <!-- SECTION CAPTURES -->
+    <div id="mediaSecCaptures" style="display:none">
+      <div style="background:rgba(0,255,136,0.04);border:1px solid rgba(0,255,136,0.15);border-radius:12px;padding:18px;margin-bottom:16px">
+        <div style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--green);margin-bottom:14px"><i class="fas fa-camera" style="margin-right:6px"></i>UPLOADER UNE CAPTURE DEPUIS L'APPAREIL</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px">
+          <div class="form-group" style="margin-bottom:0"><label style="font-size:8px">NOM DU CLIENT</label><input type="text" id="capNom" placeholder="Ex: Aminata D."></div>
+          <div class="form-group" style="margin-bottom:0"><label style="font-size:8px">MONTANT DÉPOSÉ</label><input type="text" id="capMontant" placeholder="Ex: +150,000 FCFA"></div>
+        </div>
+        <!-- Upload zone capture -->
+        <div id="capDropZone" onclick="document.getElementById('capFileInput').click()" style="border:2px dashed rgba(0,255,136,0.3);border-radius:10px;padding:28px;text-align:center;cursor:pointer;transition:all .3s;background:rgba(0,255,136,0.02)">
+          <i class="fas fa-image" style="font-size:32px;color:rgba(0,255,136,0.35);display:block;margin-bottom:10px"></i>
+          <p style="font-family:'Orbitron',sans-serif;font-size:10px;letter-spacing:1.5px;color:rgba(255,255,255,0.4);margin-bottom:4px">CLIQUEZ POUR CHOISIR UNE IMAGE</p>
+          <small style="color:rgba(0,255,136,0.4);font-size:11px">JPG, PNG, WEBP — Capture d'écran de votre application de paiement</small>
+          <input type="file" id="capFileInput" accept="image/*" capture="environment" style="display:none" onchange="previewCap(event)">
+        </div>
+        <div id="capPreviewWrap" style="display:none;margin-top:12px;border-radius:10px;overflow:hidden;border:1px solid rgba(0,255,136,0.2)">
+          <img id="capPreviewEl" style="width:100%;max-height:200px;object-fit:contain;background:#000">
+        </div>
+        <button onclick="addMediaCapture()" style="width:100%;margin-top:12px;padding:11px;background:linear-gradient(135deg,var(--green),var(--cyan));color:var(--deep);border:none;border-radius:8px;font-family:'Orbitron',sans-serif;font-size:10px;font-weight:700;letter-spacing:1.5px;cursor:pointer"><i class="fas fa-plus-circle" style="margin-right:7px"></i>AJOUTER CETTE CAPTURE AU SITE</button>
+      </div>
+      <!-- Liste captures -->
+      <div style="font-family:'Orbitron',sans-serif;font-size:9px;letter-spacing:2px;color:var(--green);margin-bottom:10px">CAPTURES EN LIGNE (<span id="capCount">0</span>)</div>
+      <div id="capListAdmin" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:8px;max-height:200px;overflow-y:auto"></div>
+    </div>
+  </div>
+</div>
+
+</body>
+</html>
